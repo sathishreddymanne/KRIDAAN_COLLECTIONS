@@ -1,0 +1,96 @@
+{
+  "$schema": "./schema/categories.schema.json",
+  "version": 2,
+  "categories": [
+    {
+      "slug": "sarees",
+      "name": "Sarees",
+      "parent": null,
+      "order": 1,
+      "enabled": true,
+      "tagline": "Silk, cotton, handloom & more",
+      "description": "Every saree in our collection – silk, cotton, handloom, designer and traditional weaves.",
+      "image": null
+    },
+    {
+      "slug": "silk-sarees",
+      "name": "Silk Sarees",
+      "order": 1,
+      "tagline": "Kanchipuram, Banarasi & soft silks",
+      "description": "Lustrous silk sarees woven with zari, from heirloom Kanchipuram and Banarasi weaves to light soft silks for every festive occasion.",
+      "image": null,
+      "parent": "sarees",
+      "enabled": true
+    },
+    {
+      "slug": "cotton-sarees",
+      "name": "Cotton Sarees",
+      "order": 2,
+      "tagline": "Breathable everyday elegance",
+      "description": "Comfortable, breathable cotton sarees for daily wear, office and summer – Chettinad, Mangalagiri, tant, Kota and more.",
+      "image": null,
+      "parent": "sarees",
+      "enabled": true
+    },
+    {
+      "slug": "handloom-sarees",
+      "name": "Handloom Sarees",
+      "order": 3,
+      "tagline": "Woven by hand, made to last",
+      "description": "Authentic handloom sarees from India's weaving clusters – Pochampally ikat, Gadwal, Narayanpet, Uppada and Venkatagiri.",
+      "image": null,
+      "parent": "sarees",
+      "enabled": true
+    },
+    {
+      "slug": "designer-sarees",
+      "name": "Designer Sarees",
+      "order": 4,
+      "tagline": "Georgette, organza & party wear",
+      "description": "Contemporary designer sarees in georgette, organza, chiffon and net – sequins, florals and ready-to-wear drapes.",
+      "image": null,
+      "parent": "sarees",
+      "enabled": true
+    },
+    {
+      "slug": "traditional-sarees",
+      "name": "Traditional Sarees",
+      "order": 5,
+      "tagline": "Regional classics & rituals",
+      "description": "Treasured regional weaves – Paithani, Kasavu, Gharchola, Sambalpuri and Ilkal – for ceremonies and celebrations.",
+      "image": null,
+      "parent": "sarees",
+      "enabled": true
+    },
+    {
+      "slug": "dress-materials",
+      "name": "Dress Materials",
+      "order": 2,
+      "tagline": "Unstitched suit sets",
+      "description": "Unstitched suit sets with top, bottom and dupatta in cotton, Chanderi, jacquard and more – tailor them your way.",
+      "image": null,
+      "parent": null,
+      "enabled": true
+    },
+    {
+      "slug": "womens-fashion",
+      "name": "Women's Fashion",
+      "order": 3,
+      "tagline": "Kurtis, Anarkalis & lehengas",
+      "description": "Ready-to-wear kurtis, kurtas, Anarkalis and lehengas for everyday comfort and festive glamour.",
+      "image": null,
+      "parent": null,
+      "enabled": true
+    },
+    {
+      "slug": "kids-fashion",
+      "name": "Kids Fashion",
+      "order": 4,
+      "tagline": "Festive wear for little ones",
+      "description": "Pattu pavadai, lehengas, frocks and kurta sets for kids – comfortable, colourful and celebration-ready.",
+      "image": null,
+      "parent": null,
+      "enabled": true
+    }
+  ]
+}

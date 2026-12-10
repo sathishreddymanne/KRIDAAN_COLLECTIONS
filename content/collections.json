@@ -1,0 +1,56 @@
+{
+  "$schema": "./schema/collections.schema.json",
+  "version": 2,
+  "affordablePriceLimit": 1999,
+  "collections": [
+    {
+      "slug": "new-arrivals",
+      "name": "New Arrivals",
+      "tagline": "Fresh from the looms",
+      "description": "The latest additions to KRIDAAN Collections – new weaves, colours and silhouettes, added every week.",
+      "rule": {
+        "type": "flag",
+        "flag": "isNewArrival"
+      }
+    },
+    {
+      "slug": "trending",
+      "name": "Trending Now",
+      "tagline": "What everyone is loving",
+      "description": "Our most enquired-about styles this season – the latest fashion trends in sarees and ethnic wear.",
+      "rule": {
+        "type": "flag",
+        "flag": "isTrending"
+      }
+    },
+    {
+      "slug": "best-sellers",
+      "name": "Best Sellers",
+      "tagline": "Customer favourites",
+      "description": "Tried, trusted and loved – the pieces our customers come back for again and again.",
+      "rule": {
+        "type": "flag",
+        "flag": "isBestSeller"
+      }
+    },
+    {
+      "slug": "affordable",
+      "name": "Affordable Collections",
+      "tagline": "Quality under ₹1,999",
+      "description": "Beautiful quality at honest prices – sarees, dress materials and ethnic wear under ₹1,999. Wholesale pricing available on request.",
+      "rule": {
+        "type": "maxPrice"
+      }
+    },
+    {
+      "slug": "sarees",
+      "name": "All Sarees",
+      "tagline": "Silk, cotton, handloom & more",
+      "description": "Every saree in our collection – silk, cotton, handloom, designer and traditional weaves.",
+      "rule": {
+        "type": "category",
+        "category": "sarees"
+      }
+    }
+  ]
+}

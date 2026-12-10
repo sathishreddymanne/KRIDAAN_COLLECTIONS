@@ -1,0 +1,210 @@
+/*
+ * TRIAL – "liquid glass" look (in the spirit of Apple's Liquid Glass).
+ * Active only while <html data-ui="glass"> (UI_STYLE in src/config/site.ts).
+ * Set UI_STYLE = "classic" to return to the previous design; this file then does nothing.
+ *
+ * Components carry neutral hook classes (ui-bottomnav, ui-card, ui-glass …) that have no
+ * styles of their own. These rules are deliberately unlayered so they override the
+ * Tailwind utilities on those elements.
+ *
+ * Performance: real see-through blur (backdrop-filter) is used ONLY on the few floating
+ * layers (bottom bar, product bar, menu drawer, toast, hero buttons). Repeated elements
+ * such as product cards use plain translucent fills, which cost nothing to scroll.
+ */
+
+[data-ui="glass"] {
+  /* frosted glass: enough milky tint that dark photos/sections underneath never hurt legibility */
+  --lg-clear: linear-gradient(160deg, rgb(255 255 255 / 0.8), rgb(255 252 248 / 0.66) 55%, rgb(255 255 255 / 0.74));
+  --lg-filter: blur(18px) saturate(180%) brightness(1.08);
+  --lg-rim:
+    inset 0 1px 1px rgb(255 255 255 / 0.95),
+    inset 0 -1px 1px rgb(255 255 255 / 0.45),
+    inset 1px 0 1px rgb(255 255 255 / 0.35),
+    inset -1px 0 1px rgb(255 255 255 / 0.35),
+    inset 0 0 14px rgb(255 255 255 / 0.28);
+  --lg-drop: 0 2px 6px rgb(40 4 12 / 0.1), 0 14px 34px -10px rgb(40 4 12 / 0.32);
+  /* solid-ish light panels for repeated elements (no blur) */
+  --lg-panel: linear-gradient(155deg, rgb(255 255 255 / 0.92), rgb(255 255 255 / 0.66));
+  --lg-panel-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 1),
+    inset 0 -1px 0 rgb(255 255 255 / 0.5),
+    0 1px 2px rgb(58 9 20 / 0.05),
+    0 10px 26px -14px rgb(58 9 20 / 0.28);
+}
+
+/* Soft crimson & gold light behind the page (scrolls with it – no fixed background) */
+[data-ui="glass"] body {
+  background-color: #fbf7f0;
+  background-image:
+    radial-gradient(55rem 38rem at -12% 0, rgb(176 35 56 / 0.1), transparent 62%),
+    radial-gradient(48rem 40rem at 112% 30rem, rgb(226 184 90 / 0.18), transparent 60%);
+  background-repeat: no-repeat;
+}
+
+/* Specular highlight shared by the floating glass layers */
+[data-ui="glass"] .ui-bottomnav::before,
+[data-ui="glass"] .ui-stickybar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    radial-gradient(120% 140% at 12% -30%, rgb(255 255 255 / 0.55), transparent 45%),
+    radial-gradient(90% 120% at 95% 130%, rgb(255 255 255 / 0.3), transparent 50%);
+}
+
+/* ---------- Mobile bottom bar: floating liquid-glass capsule ---------- */
+[data-ui="glass"] .ui-bottomnav {
+  left: 0.85rem;
+  right: 0.85rem;
+  bottom: calc(0.65rem + env(safe-area-inset-bottom));
+  padding: 0 0.3rem;
+  border: 1px solid rgb(255 255 255 / 0.6);
+  border-radius: 999px;
+  background: var(--lg-clear);
+  -webkit-backdrop-filter: var(--lg-filter);
+  backdrop-filter: var(--lg-filter);
+  box-shadow: var(--lg-rim), var(--lg-drop);
+}
+[data-ui="glass"] .ui-bottomnav-list {
+  height: 3.85rem;
+}
+[data-ui="glass"] .ui-bottomnav-indicator {
+  display: none;
+}
+[data-ui="glass"] .ui-bottomnav-item {
+  isolation: isolate;
+  text-shadow: 0 0 6px rgb(255 255 255 / 0.9);
+  transition: transform 0.2s cubic-bezier(0.3, 1.5, 0.6, 1);
+}
+/* active tab: a brighter glass droplet behind icon + label */
+[data-ui="glass"] .ui-bottomnav-item[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  inset: 0.3rem 0.1rem;
+  z-index: -1;
+  border-radius: 999px;
+  background: linear-gradient(160deg, rgb(255 255 255 / 0.75), rgb(255 255 255 / 0.4));
+  box-shadow:
+    inset 0 1px 1px rgb(255 255 255 / 1),
+    inset 0 -1px 1px rgb(122 15 32 / 0.08),
+    0 3px 10px -4px rgb(94 10 25 / 0.35);
+}
+[data-ui="glass"] .ui-bottomnav-item:active {
+  transform: scale(0.9);
+}
+@media (width < 48rem) {
+  [data-ui="glass"] .ui-main {
+    padding-bottom: calc(5.4rem + env(safe-area-inset-bottom));
+  }
+}
+
+/* Product page: price + enquire bar floats just above the bottom bar */
+[data-ui="glass"] .ui-stickybar {
+  left: 0.85rem;
+  right: 0.85rem;
+  bottom: calc(3.85rem + 1.15rem + env(safe-area-inset-bottom));
+  border: 1px solid rgb(255 255 255 / 0.6);
+  border-radius: 1.75rem;
+  background: var(--lg-clear);
+  -webkit-backdrop-filter: var(--lg-filter);
+  backdrop-filter: var(--lg-filter);
+  box-shadow: var(--lg-rim), var(--lg-drop);
+}
+
+/* ---------- Product cards: rounded glassy boxes (no blur → fast scrolling) ---------- */
+[data-ui="glass"] .ui-card {
+  padding: 0.45rem 0.45rem 0.8rem;
+  border: 1px solid rgb(255 255 255 / 0.9);
+  border-radius: 1.5rem;
+  background: var(--lg-panel);
+  box-shadow: var(--lg-panel-shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+[data-ui="glass"] .ui-card > div:first-child {
+  border-radius: 1.1rem;
+  box-shadow: none;
+}
+[data-ui="glass"] .ui-card > div:last-child {
+  padding-inline: 0.35rem;
+}
+@media (hover: hover) {
+  [data-ui="glass"] .ui-card:hover {
+    transform: translateY(-3px);
+    box-shadow: inset 0 1px 0 #fff, 0 22px 44px -18px rgb(58 9 20 / 0.4);
+  }
+}
+
+/* ---------- Light panels (trust strip, menus, dropdowns, filter bar) ---------- */
+[data-ui="glass"] .ui-glass,
+[data-ui="glass"] .ui-toolbar {
+  border-color: rgb(255 255 255 / 0.9);
+  background: var(--lg-panel);
+  box-shadow: var(--lg-panel-shadow);
+}
+
+/* Inputs, selects and toggles */
+[data-ui="glass"] .ui-glass-input {
+  border-color: rgb(255 255 255 / 0.95);
+  background-color: rgb(255 255 255 / 0.85);
+  box-shadow:
+    inset 0 1px 0 #fff,
+    inset 0 1px 3px rgb(58 9 20 / 0.06),
+    0 6px 18px -12px rgb(58 9 20 / 0.3);
+}
+[data-ui="glass"] .ui-glass-input:focus {
+  border-color: var(--color-gold-400);
+}
+
+/* Round glass button on product photos (wishlist heart) – no blur, many on a page */
+[data-ui="glass"] .ui-glass-btn {
+  border: 1px solid rgb(255 255 255 / 0.85);
+  background: linear-gradient(160deg, rgb(255 255 255 / 0.9), rgb(255 255 255 / 0.62));
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: inset 0 1px 1px #fff, inset 0 -1px 1px rgb(255 255 255 / 0.5), 0 6px 14px -8px rgb(58 9 20 / 0.5);
+}
+
+/* Glass on crimson (hero buttons and arrows) */
+[data-ui="glass"] .ui-glass-dark {
+  border-color: rgb(255 255 255 / 0.4);
+  background: linear-gradient(160deg, rgb(255 255 255 / 0.22), rgb(255 255 255 / 0.06));
+  -webkit-backdrop-filter: blur(8px) saturate(170%);
+  backdrop-filter: blur(8px) saturate(170%);
+  box-shadow:
+    inset 0 1px 1px rgb(255 255 255 / 0.55),
+    inset 0 -1px 1px rgb(255 255 255 / 0.15),
+    0 10px 26px -12px rgb(20 2 6 / 0.6);
+}
+[data-ui="glass"] .ui-glass-dark:hover {
+  background: linear-gradient(160deg, rgb(255 255 255 / 0.3), rgb(255 255 255 / 0.1));
+}
+
+/* Mobile menu drawer */
+[data-ui="glass"] .ui-drawer {
+  background: linear-gradient(170deg, rgb(251 247 240 / 0.9), rgb(251 247 240 / 0.8));
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  backdrop-filter: blur(18px) saturate(170%);
+  border-right: 1px solid rgb(255 255 255 / 0.8);
+  border-radius: 0 1.75rem 1.75rem 0;
+  overflow: hidden;
+}
+
+/* Toast messages: dark crimson glass pill */
+[data-ui="glass"] .ui-toast {
+  border: 1px solid rgb(255 255 255 / 0.18);
+  background: linear-gradient(160deg, rgb(94 10 25 / 0.82), rgb(34 4 10 / 0.76));
+  -webkit-backdrop-filter: var(--lg-filter);
+  backdrop-filter: var(--lg-filter);
+  box-shadow: inset 0 1px 1px rgb(255 255 255 / 0.25), var(--lg-drop);
+}
+
+/* Accessibility: users who ask for less transparency get solid surfaces */
+@media (prefers-reduced-transparency: reduce) {
+  [data-ui="glass"] .ui-bottomnav,
+  [data-ui="glass"] .ui-stickybar,
+  [data-ui="glass"] .ui-drawer { background: #fbf7f0; }
+  [data-ui="glass"] .ui-toast { background: #3d0611; }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kridaan-collections/schema/categories.schema.json",
+  "title": "KRIDAAN Collections categories",
+  "description": "The 8 shop categories. A product's \"category\" must be one of these slugs. Adding a NEW slug also needs a code change (src/types/catalog.ts and products.schema.json).",
+  "type": "object",
+  "required": ["version", "groups", "categories"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "version": { "type": "integer", "const": 1 },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "name"],
+        "properties": { "slug": { "enum": ["sarees", "apparel"] }, "name": { "type": "string" } },
+        "additionalProperties": false
+      }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "name", "group", "order"],
+        "properties": {
+          "slug": { "enum": ["silk-sarees", "cotton-sarees", "handloom-sarees", "designer-sarees", "traditional-sarees", "dress-materials", "womens-fashion", "kids-fashion"] },
+          "name": { "type": "string" },
+          "group": { "enum": ["sarees", "apparel"] },
+          "order": { "type": "integer", "description": "Display order (1 = first)" },
+          "tagline": { "type": "string" },
+          "description": { "type": "string" },
+          "image": { "type": ["string", "null"], "description": "Optional cover image under /public. null = use the first product's image" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

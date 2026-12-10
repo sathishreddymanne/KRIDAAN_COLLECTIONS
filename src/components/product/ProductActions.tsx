@@ -1,0 +1,119 @@
+"use client";
+
+import { Share2 } from "lucide-react";
+import { SITE_URL } from "@/config/site";
+import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
+import { productEnquiryMessage, productUrl, whatsappUrl } from "@/lib/whatsapp";
+import { useIsClient } from "@/lib/wishlist";
+import { toast } from "@/lib/toast";
+import { cn } from "@/lib/format";
+import { WishlistButton } from "./WishlistButton";
+
+interface ProductRef {
+  id: string;
+  slug: string;
+  name: string;
+  price: number;
+  availability: string;
+}
+
+function useProductLink(slug: string) {
+  const isClient = useIsClient();
+  return productUrl(slug, isClient ? window.location.origin : SITE_URL);
+}
+
+export function WhatsAppEnquiryButton({
+  product,
+  className,
+  compact,
+  size = "md",
+}: {
+  product: ProductRef;
+  className?: string;
+  compact?: boolean;
+  /** "card" = small button under a product card */
+  size?: "md" | "card";
+}) {
+  const url = useProductLink(product.slug);
+  const href = whatsappUrl(productEnquiryMessage({ name: product.name, price: product.price, url, id: product.id }));
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={cn(
+        "inline-flex items-center justify-center rounded-full bg-whatsapp font-medium text-white shadow-soft transition hover:brightness-110 active:scale-[0.98]",
+        size === "card" ? "h-9 gap-1 whitespace-nowrap px-1.5 text-[0.7rem] tracking-tight sm:text-[0.74rem] md:h-10 md:gap-1.5 md:text-[0.8rem]" : "h-12 gap-2 px-6 text-[0.95rem]",
+        className,
+      )}
+    >
+      <WhatsAppIcon className={size === "card" ? "size-3.5 shrink-0 md:size-4" : "size-5"} />
+      {compact ? "Enquire" : product.availability === "out_of_stock" ? "Ask about restock" : "Enquire on WhatsApp"}
+      <span className="sr-only"> (opens WhatsApp)</span>
+    </a>
+  );
+}
+
+export function ShareButton({ product, className, iconOnly }: { product: ProductRef; className?: string; iconOnly?: boolean }) {
+  const url = useProductLink(product.slug);
+  const share = async () => {
+    const data = { title: product.name, text: `${product.name} – KRIDAAN Collections`, url };
+    try {
+      if (navigator.share) {
+        await navigator.share(data);
+        return;
+      }
+    } catch (e) {
+      if ((e as Error).name === "AbortError") return;
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+      toast("Product link copied");
+    } catch {
+      window.prompt("Copy this product link:", url);
+    }
+  };
+  return (
+    <button
+      type="button"
+      onClick={share}
+      aria-label={`Share ${product.name}`}
+      className={cn(
+        "inline-flex h-12 items-center justify-center gap-2 rounded-full border border-cream-300 bg-white text-[0.95rem] font-medium text-ink transition hover:border-maroon-700/50 active:scale-[0.98]",
+        iconOnly ? "w-12" : "px-5",
+        className,
+      )}
+    >
+      <Share2 className="size-[18px]" aria-hidden="true" />
+      {!iconOnly && "Share"}
+    </button>
+  );
+}
+
+export function ProductActions({ product }: { product: ProductRef }) {
+  return (
+    <div className="flex flex-col gap-3">
+      <WhatsAppEnquiryButton product={product} className="w-full" />
+      <div className="flex gap-3">
+        <WishlistButton productId={product.id} productName={product.name} variant="full" className="flex-1" />
+        <ShareButton product={product} />
+      </div>
+    </div>
+  );
+}
+
+/** Sticky enquiry bar for phones, shown above the bottom navigation. */
+export function ProductStickyBar({ product, priceLabel }: { product: ProductRef; priceLabel: string }) {
+  return (
+    <div className="ui-stickybar fixed inset-x-0 bottom-[calc(4.25rem+env(safe-area-inset-bottom))] z-30 border-t border-cream-200 bg-ivory/95 px-4 py-2.5 backdrop-blur md:hidden">
+      <div className="flex items-center gap-3">
+        <div className="min-w-0 flex-1">
+          <p className="truncate text-xs text-muted">{product.name}</p>
+          <p className="font-semibold text-maroon-800">{priceLabel}</p>
+        </div>
+        <WishlistButton productId={product.id} productName={product.name} className="size-11 border border-cream-300 shadow-none" />
+        <WhatsAppEnquiryButton product={product} compact className="h-11 px-5" />
+      </div>
+    </div>
+  );
+}

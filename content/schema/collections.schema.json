@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kridaan-collections/schema/collections.schema.json",
+  "title": "KRIDAAN Collections – collections & homepage banners",
+  "description": "Automatic collections (filled from product flags/prices), the homepage hero slides and the featured collection cards.",
+  "type": "object",
+  "required": ["version", "affordablePriceLimit", "collections", "featured", "heroSlides"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "version": { "type": "integer", "const": 1 },
+    "affordablePriceLimit": { "type": "number", "minimum": 0, "description": "Products at or below this price (INR) appear in the 'affordable' collection" },
+    "collections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "name", "rule"],
+        "properties": {
+          "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "name": { "type": "string" },
+          "tagline": { "type": "string" },
+          "description": { "type": "string" },
+          "rule": {
+            "oneOf": [
+              { "type": "object", "required": ["type", "flag"], "properties": { "type": { "const": "flag" }, "flag": { "enum": ["isNewArrival", "isTrending", "isBestSeller", "isFeatured"] } }, "additionalProperties": false },
+              { "type": "object", "required": ["type"], "properties": { "type": { "const": "maxPrice" } }, "additionalProperties": false },
+              { "type": "object", "required": ["type", "group"], "properties": { "type": { "const": "group" }, "group": { "enum": ["sarees", "apparel"] } }, "additionalProperties": false }
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "offers": {
+      "type": "array",
+      "description": "Discount tiles shown under the homepage banner. Tapping a tile opens the matching products.",
+      "items": {
+        "type": "object",
+        "required": ["title", "href"],
+        "properties": {
+          "discount": { "type": ["integer", "null"], "minimum": 1, "maximum": 95, "description": "Shown big as e.g. 50% OFF. null = show the title big instead." },
+          "title": { "type": "string" },
+          "subtitle": { "type": "string" },
+          "href": { "type": "string", "description": "Where the tile goes, e.g. /collections/sarees?off=50 (sarees with 50% off or more) or /shop?max=999" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "featured": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "href", "image"],
+        "properties": { "title": { "type": "string" }, "subtitle": { "type": "string" }, "href": { "type": "string" }, "image": { "type": "string" } },
+        "additionalProperties": false
+      }
+    },
+    "heroSlides": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["title", "cta", "image", "mobileImage"],
+        "properties": {
+          "eyebrow": { "type": "string" },
+          "title": { "type": "string" },
+          "text": { "type": "string" },
+          "cta": { "$ref": "#/$defs/link" },
+          "secondaryCta": { "$ref": "#/$defs/link" },
+          "image": { "type": "string", "description": "Desktop banner, 1920×960 (2:1) recommended" },
+          "mobileImage": { "type": "string", "description": "Mobile banner, 900×1200 (3:4) recommended" },
+          "photo": { "type": "boolean", "description": "true = a real photo that already carries the branding: on phones only the buttons are shown over it (build with scripts/make-hero-photo.mjs)" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "$defs": {
+    "link": { "type": "object", "required": ["label", "href"], "properties": { "label": { "type": "string" }, "href": { "type": "string" } }, "additionalProperties": false }
+  },
+  "additionalProperties": false
+}

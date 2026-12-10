@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kridaan-collections/schema/site.schema.json",
+  "title": "KRIDAAN Collections business details",
+  "description": "Brand, contact, address and social links. Empty strings are placeholders shown as 'To be updated'.",
+  "type": "object",
+  "required": ["version", "brand", "contact", "address", "social"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "_readme": { "type": "string" },
+    "version": { "type": "integer", "const": 1 },
+    "brand": {
+      "type": "object",
+      "required": ["name", "tagline", "description"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "tagline": { "type": "string" },
+        "description": { "type": "string", "description": "Used for SEO and link previews" },
+        "logo": { "type": "string", "description": "Path under /public" }
+      },
+      "additionalProperties": false
+    },
+    "contact": {
+      "type": "object",
+      "properties": {
+        "whatsappNumber": { "type": "string", "pattern": "^(|[0-9]{10,15})$", "description": "Country code + number, digits only, e.g. 919876543210" },
+        "phone": { "type": "string", "description": "As it should be displayed, e.g. +91 98765 43210" },
+        "email": { "type": "string", "pattern": "^(|[^@\s]+@[^@\s]+\.[^@\s]+)$" }
+      },
+      "additionalProperties": false
+    },
+    "address": {
+      "type": "object",
+      "properties": {
+        "line1": { "type": "string", "description": "Shop / door number and street" },
+        "line2": { "type": "string", "description": "Building, landmark (optional)" },
+        "area": { "type": "string", "description": "Locality / area" },
+        "city": { "type": "string" },
+        "state": { "type": "string" },
+        "pincode": { "type": "string", "pattern": "^(|[0-9]{6})$" },
+        "country": { "type": "string" },
+        "mapUrl": { "type": "string", "description": "Google Maps share link for the store (optional)" }
+      },
+      "additionalProperties": false
+    },
+    "businessHours": { "type": "string", "description": "Free text, e.g. Mon–Sat 10 AM – 8 PM, Sunday closed" },
+    "social": {
+      "type": "object",
+      "properties": {
+        "instagram": { "type": "string", "description": "Full URL, e.g. https://instagram.com/kridaancollections" },
+        "facebook": { "type": "string" },
+        "youtube": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

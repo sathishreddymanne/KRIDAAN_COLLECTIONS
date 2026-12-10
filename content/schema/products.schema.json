@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kridaan-collections/schema/products.schema.json",
+  "title": "KRIDAAN Collections product catalogue",
+  "description": "Source of truth for all products. Edited by hand today and by the GitHub-based admin portal in Phase 2.",
+  "type": "object",
+  "required": ["version", "products"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "version": { "type": "integer", "const": 1 },
+    "updatedAt": { "type": "string", "format": "date-time" },
+    "products": { "type": "array", "items": { "$ref": "#/$defs/product" } }
+  },
+  "$defs": {
+    "product": {
+      "type": "object",
+      "required": ["id", "slug", "name", "category", "price", "images", "availability"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[A-Z0-9-]+$", "description": "Stable product ID. Never change it once published: wishlists reference it." },
+        "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "description": "URL segment: /product/<slug>" },
+        "name": { "type": "string", "minLength": 1 },
+        "category": { "enum": ["silk-sarees", "cotton-sarees", "handloom-sarees", "designer-sarees", "traditional-sarees", "dress-materials", "womens-fashion", "kids-fashion"] },
+        "price": { "type": "number", "minimum": 0, "description": "Selling price in INR" },
+        "originalPrice": { "type": ["number", "null"], "minimum": 0, "description": "Optional MRP / original price, shown struck through when higher than price" },
+        "description": { "type": "string" },
+        "images": { "type": "array", "minItems": 1, "items": { "type": "string", "description": "Path under /public, e.g. /images/products/kc-slk-001/1.webp" } },
+        "availability": { "enum": ["in_stock", "limited", "out_of_stock"] },
+        "isNewArrival": { "type": "boolean" },
+        "isTrending": { "type": "boolean" },
+        "isBestSeller": { "type": "boolean" },
+        "isFeatured": { "type": "boolean" },
+        "fabricType": { "type": "string", "description": "Optional fabric for the Fabric filter, e.g. Silk, Cotton, Silk Cotton, Georgette, Organza. Worked out from details.fabric when missing." },
+        "colors": { "type": "array", "items": { "enum": ["red", "maroon", "pink", "orange", "yellow", "green", "blue", "purple", "white", "black", "gold"] }, "description": "Optional colours for the Colour filter. Worked out from the product name when missing." },
+        "occasions": { "type": "array", "items": { "enum": ["wedding", "festive", "party", "pooja", "office", "daily"] }, "description": "Optional occasions for the Occasion filter. Worked out from details.occasion when missing." },
+        "details": {
+          "type": "object",
+          "properties": {
+            "fabric": { "type": "string" },
+            "length": { "type": "string" },
+            "occasion": { "type": "string" },
+            "care": { "type": "string" }
+          },
+          "additionalProperties": { "type": "string" }
+        },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "isDemo": { "type": "boolean", "description": "true for Phase 1 placeholder products" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      }
+    }
+  }
+}

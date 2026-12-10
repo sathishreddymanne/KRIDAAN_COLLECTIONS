@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "enabled": true,
+      "eyebrow": "",
+      "title": "Top banners",
+      "text": "",
+      "background": "plain"
+    },
+    {
+      "id": "categories",
+      "type": "categories",
+      "enabled": true,
+      "eyebrow": "",
+      "title": "Shop by category",
+      "text": "",
+      "background": "plain",
+      "style": "strip",
+      "tabs": [
+        "sarees",
+        "womens-fashion",
+        "kids-fashion"
+      ]
+    },
+    {
+      "id": "offers",
+      "type": "offers",
+      "enabled": true,
+      "eyebrow": "",
+      "title": "Offer tiles",
+      "text": "",
+      "background": "plain"
+    },
+    {
+      "id": "featured",
+      "type": "featured",
+      "enabled": true,
+      "eyebrow": "Curated for you",
+      "title": "Featured Collections",
+      "text": "",
+      "background": "tinted",
+      "cards": [
+        {
+          "title": "Wedding Silks",
+          "subtitle": "Kanchipuram & Banarasi heirlooms",
+          "href": "/category/silk-sarees",
+          "image": "/images/banners/collection-wedding-silks.webp"
+        },
+        {
+          "title": "Handloom Heritage",
+          "subtitle": "Ikat, Gadwal & Uppada weaves",
+          "href": "/category/handloom-sarees",
+          "image": "/images/banners/collection-handloom-heritage.webp"
+        },
+        {
+          "title": "Everyday Cottons",
+          "subtitle": "Light, breathable & under ₹1,999",
+          "href": "/category/cotton-sarees",
+          "image": "/images/banners/collection-everyday-cotton.webp"
+        }
+      ]
+    },
+    {
+      "id": "trending",
+      "type": "products",
+      "enabled": true,
+      "eyebrow": "Most loved this season",
+      "title": "Trending Sarees",
+      "text": "",
+      "background": "plain",
+      "source": {
+        "collection": "trending",
+        "category": "sarees",
+        "tag": null,
+        "productIds": []
+      },
+      "limit": 8,
+      "link": "/collections/trending"
+    },
+    {
+      "id": "new-arrivals",
+      "type": "products",
+      "enabled": true,
+      "eyebrow": "Fresh from the looms",
+      "title": "New Arrivals",
+      "text": "",
+      "background": "plain",
+      "source": {
+        "collection": "new-arrivals",
+        "category": null,
+        "tag": null,
+        "productIds": []
+      },
+      "limit": 8,
+      "link": "/collections/new-arrivals"
+    },
+    {
+      "id": "best-sellers",
+      "type": "products",
+      "enabled": true,
+      "eyebrow": "Customer favourites",
+      "title": "Best Sellers",
+      "text": "",
+      "background": "tinted",
+      "source": {
+        "collection": "best-sellers",
+        "category": null,
+        "tag": null,
+        "productIds": []
+      },
+      "limit": 8,
+      "link": "/collections/best-sellers"
+    },
+    {
+      "id": "special-offers",
+      "type": "promotions",
+      "enabled": true,
+      "eyebrow": "Limited time",
+      "title": "Special Offers",
+      "text": "",
+      "background": "plain"
+    },
+    {
+      "id": "affordable",
+      "type": "affordable",
+      "enabled": true,
+      "eyebrow": "Affordable Collections",
+      "title": "Beautiful styles under ₹1,999",
+      "text": "",
+      "background": "plain"
+    },
+    {
+      "id": "saree-collection",
+      "type": "products",
+      "enabled": false,
+      "eyebrow": "Silk · Cotton · Handloom",
+      "title": "Saree Collections",
+      "text": "",
+      "background": "plain",
+      "source": {
+        "collection": null,
+        "category": "sarees",
+        "tag": null,
+        "productIds": []
+      },
+      "limit": 8,
+      "link": "/category/sarees"
+    },
+    {
+      "id": "handloom",
+      "type": "products",
+      "enabled": false,
+      "eyebrow": "Woven by hand",
+      "title": "Handloom Collections",
+      "text": "",
+      "background": "tinted",
+      "source": {
+        "collection": null,
+        "category": "handloom-sarees",
+        "tag": null,
+        "productIds": []
+      },
+      "limit": 8,
+      "link": "/category/handloom-sarees"
+    },
+    {
+      "id": "womens-fashion",
+      "type": "products",
+      "enabled": true,
+      "eyebrow": "Kurtis · Anarkalis · Lehengas",
+      "title": "Women's Fashion",
+      "text": "",
+      "background": "plain",
+      "source": {
+        "collection": null,
+        "category": "womens-fashion",
+        "tag": null,
+        "productIds": []
+      },
+      "limit": 8,
+      "link": "/category/womens-fashion"
+    },
+    {
+      "id": "kids-fashion",
+      "type": "products",
+      "enabled": true,
+      "eyebrow": "Little ones, big celebrations",
+      "title": "Kids Fashion",
+      "text": "",
+      "background": "tinted",
+      "source": {
+        "collection": null,
+        "category": "kids-fashion",
+        "tag": null,
+        "productIds": []
+      },
+      "limit": 8,
+      "link": "/category/kids-fashion"
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "enabled": true,
+      "eyebrow": "",
+      "title": "About us",
+      "text": "",
+      "background": "plain"
+    },
+    {
+      "id": "testimonials",
+      "type": "testimonials",
+      "enabled": false,
+      "eyebrow": "Happy customers",
+      "title": "What our customers say",
+      "text": "",
+      "background": "plain",
+      "items": []
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "enabled": true,
+      "eyebrow": "",
+      "title": "Order on WhatsApp",
+      "text": "",
+      "background": "plain"
+    }
+  ]
+}

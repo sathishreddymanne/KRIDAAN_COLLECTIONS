@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "promotions": [
+    {
+      "id": "offer-1",
+      "enabled": true,
+      "title": "Sarees",
+      "subtitle": "Flat 50% off & more",
+      "discount": 50,
+      "image": null,
+      "target": {
+        "categories": [
+          "sarees"
+        ],
+        "productIds": [],
+        "minDiscount": 50,
+        "maxPrice": null
+      },
+      "placements": [
+        "tiles"
+      ],
+      "start": null,
+      "end": null,
+      "hideWhenExpired": true,
+      "createdAt": "2026-12-10"
+    },
+    {
+      "id": "offer-2",
+      "enabled": true,
+      "title": "Sarees",
+      "subtitle": "40% off & more",
+      "discount": 40,
+      "image": null,
+      "target": {
+        "categories": [
+          "sarees"
+        ],
+        "productIds": [],
+        "minDiscount": 40,
+        "maxPrice": null
+      },
+      "placements": [
+        "tiles"
+      ],
+      "start": null,
+      "end": null,
+      "hideWhenExpired": true,
+      "createdAt": "2026-12-10"
+    },
+    {
+      "id": "offer-3",
+      "enabled": true,
+      "title": "Everything",
+      "subtitle": "30% off & more",
+      "discount": 30,
+      "image": null,
+      "target": {
+        "categories": [],
+        "productIds": [],
+        "minDiscount": 30,
+        "maxPrice": null
+      },
+      "placements": [
+        "tiles"
+      ],
+      "start": null,
+      "end": null,
+      "hideWhenExpired": true,
+      "createdAt": "2026-12-10"
+    },
+    {
+      "id": "offer-4",
+      "enabled": true,
+      "title": "Under ₹999",
+      "subtitle": "Budget picks",
+      "discount": null,
+      "image": null,
+      "target": {
+        "categories": [],
+        "productIds": [],
+        "minDiscount": null,
+        "maxPrice": 999
+      },
+      "placements": [
+        "tiles"
+      ],
+      "start": null,
+      "end": null,
+      "hideWhenExpired": true,
+      "createdAt": "2026-12-10"
+    }
+  ]
+}

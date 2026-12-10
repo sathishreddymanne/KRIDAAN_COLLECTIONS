@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "slides": [
+    {
+      "id": "slide-1",
+      "enabled": true,
+      "eyebrow": "Welcome to",
+      "title": "KRIDAAN Collections",
+      "text": "Sarees, handlooms, dress materials and women’s & kids fashion wear – handpicked with love and offered at honest retail and wholesale prices.",
+      "cta": {
+        "label": "Explore Collections",
+        "href": "/shop"
+      },
+      "secondaryCta": {
+        "label": "Our Story",
+        "href": "/about"
+      },
+      "image": "/images/banners/hero-store-photo.webp",
+      "mobileImage": "/images/banners/hero-store-photo-mobile.webp",
+      "photo": true
+    },
+    {
+      "id": "slide-2",
+      "enabled": true,
+      "eyebrow": "Kridaan Collections",
+      "title": "Tradition Woven with Elegance",
+      "text": "Sarees, handlooms, dress materials and women’s & kids fashion wear – handpicked silks and weaves at prices that feel like family.",
+      "cta": {
+        "label": "Shop Silk Sarees",
+        "href": "/category/silk-sarees"
+      },
+      "secondaryCta": {
+        "label": "View All Sarees",
+        "href": "/collections/sarees"
+      },
+      "image": "/images/banners/hero-festive-silks.webp",
+      "mobileImage": "/images/banners/hero-festive-silks-mobile.webp"
+    },
+    {
+      "id": "slide-3",
+      "enabled": true,
+      "eyebrow": "Just Arrived",
+      "title": "New Season, New Weaves",
+      "text": "Fresh designer sarees, dress materials and festive wear for the whole family.",
+      "cta": {
+        "label": "Explore New Arrivals",
+        "href": "/collections/new-arrivals"
+      },
+      "secondaryCta": {
+        "label": "Trending Now",
+        "href": "/collections/trending"
+      },
+      "image": "/images/banners/hero-new-arrivals.webp",
+      "mobileImage": "/images/banners/hero-new-arrivals-mobile.webp"
+    },
+    {
+      "id": "slide-4",
+      "enabled": true,
+      "eyebrow": "Retail & Wholesale",
+      "title": "Quality Collections, Honest Prices",
+      "text": "Affordable everyday styles with special wholesale pricing for bulk and boutique orders.",
+      "cta": {
+        "label": "Shop Under ₹1,999",
+        "href": "/collections/affordable"
+      },
+      "secondaryCta": {
+        "label": "Enquire on WhatsApp",
+        "href": "/contact"
+      },
+      "image": "/images/banners/hero-wholesale.webp",
+      "mobileImage": "/images/banners/hero-wholesale-mobile.webp"
+    }
+  ]
+}

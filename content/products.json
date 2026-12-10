@@ -1,0 +1,1260 @@
+{
+  "$schema": "./schema/products.schema.json",
+  "version": 1,
+  "updatedAt": "2026-12-10T08:42:00.832Z",
+  "products": [
+    {
+      "id": "KC-SLK-008",
+      "slug": "rose-flower",
+      "name": "rose flower",
+      "category": "silk-sarees",
+      "price": 89,
+      "originalPrice": 199,
+      "description": "you can use every occasion ! testing purpose",
+      "images": [
+        "/images/products/kc-slk-008/mxhb69z2-1.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "natural flower",
+        "length": "10",
+        "occasion": "wedding",
+        "care": "one time use"
+      },
+      "tags": [],
+      "isDemo": false,
+      "createdAt": "2026-12-10",
+      "updatedAt": "2026-12-10"
+    },
+    {
+      "id": "KC-SLK-007",
+      "slug": "silk-saree-1",
+      "name": "Silk Saree 1",
+      "category": "silk-sarees",
+      "price": 1500,
+      "originalPrice": 3000,
+      "description": "Good for gift",
+      "images": [
+        "/images/products/kc-slk-007/mxfre8kr-1.webp"
+      ],
+      "availability": "limited",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Silk"
+      },
+      "tags": [],
+      "isDemo": false,
+      "createdAt": "2026-12-09",
+      "updatedAt": "2026-12-09"
+    },
+    {
+      "id": "KC-SLK-001",
+      "slug": "kanchipuram-pure-silk-saree-maroon-and-green-temple-border",
+      "name": "Kanchipuram Pure Silk Saree – Maroon & Green Temple Border",
+      "category": "silk-sarees",
+      "price": 5500,
+      "originalPrice": 10999,
+      "description": "A heirloom-style Kanchipuram silk woven in deep maroon with delicate gold buttas, finished with a bottle-green temple border and a richly striped zari pallu. A timeless choice for weddings and festive mornings.",
+      "images": [
+        "/images/products/kc-slk-001/1.webp",
+        "/images/products/kc-slk-001/2.webp",
+        "/images/products/kc-slk-001/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": true,
+      "isBestSeller": true,
+      "isFeatured": true,
+      "details": {
+        "fabric": "Pure silk with zari",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Wedding, festive",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-10-02",
+      "updatedAt": "2026-12-09"
+    },
+    {
+      "id": "KC-SLK-002",
+      "slug": "soft-silk-saree-peacock-blue-with-zari-buttas",
+      "name": "Soft Silk Saree – Peacock Blue with Zari Buttas",
+      "category": "silk-sarees",
+      "price": 3600,
+      "originalPrice": 6599,
+      "description": "Lightweight soft silk in a luminous peacock blue, scattered with gold zari buttas and a contrast magenta mango border. Easy to drape and comfortable all day.",
+      "images": [
+        "/images/products/kc-slk-002/1.webp",
+        "/images/products/kc-slk-002/2.webp",
+        "/images/products/kc-slk-002/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Soft silk",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Festive, family functions",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-28",
+      "updatedAt": "2026-12-09"
+    },
+    {
+      "id": "KC-SLK-003",
+      "slug": "banarasi-silk-saree-emerald-green-floral-jaal",
+      "name": "Banarasi Silk Saree – Emerald Green Floral Jaal",
+      "category": "silk-sarees",
+      "price": 6999,
+      "originalPrice": 8999,
+      "description": "Classic Banarasi weaving with an all-over floral jaal in antique gold on emerald green silk. The vine border and heavy pallu give it a regal finish.",
+      "images": [
+        "/images/products/kc-slk-003/1.webp",
+        "/images/products/kc-slk-003/2.webp",
+        "/images/products/kc-slk-003/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Banarasi silk",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Wedding, reception",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-09-14",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-SLK-004",
+      "slug": "mysore-crepe-silk-saree-rani-pink",
+      "name": "Mysore Crepe Silk Saree – Rani Pink",
+      "category": "silk-sarees",
+      "price": 4599,
+      "originalPrice": null,
+      "description": "Fluid Mysore crepe silk in a vibrant rani pink with a soft natural sheen, edged with a slim gold rudraksha border. Elegant in its simplicity.",
+      "images": [
+        "/images/products/kc-slk-004/1.webp",
+        "/images/products/kc-slk-004/2.webp",
+        "/images/products/kc-slk-004/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Crepe silk",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Festive, office celebrations",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-30",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-SLK-005",
+      "slug": "kanchi-bridal-silk-saree-deep-red-zari-checks",
+      "name": "Kanchi Bridal Silk Saree – Deep Red Zari Checks",
+      "category": "silk-sarees",
+      "price": 12999,
+      "originalPrice": 15499,
+      "description": "A bridal Kanchi silk in auspicious deep red with fine gold zari checks, a broad temple border and a grand pallu. Crafted for the most special day.",
+      "images": [
+        "/images/products/kc-slk-005/1.webp",
+        "/images/products/kc-slk-005/2.webp",
+        "/images/products/kc-slk-005/3.webp"
+      ],
+      "availability": "limited",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "details": {
+        "fabric": "Pure silk with heavy zari",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Bridal, muhurtham",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-10-20",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-SLK-006",
+      "slug": "art-silk-saree-mustard-yellow-with-magenta-border",
+      "name": "Art Silk Saree – Mustard Yellow with Magenta Border",
+      "category": "silk-sarees",
+      "price": 1899,
+      "originalPrice": 3799,
+      "description": "Budget-friendly art silk with the look of a classic silk – mustard yellow body, tiny magenta dots and a bold zigzag zari border.",
+      "images": [
+        "/images/products/kc-slk-006/1.webp",
+        "/images/products/kc-slk-006/2.webp",
+        "/images/products/kc-slk-006/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Art silk",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Festive, gifting",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-05",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-CTN-001",
+      "slug": "chettinad-cotton-saree-mustard-checks",
+      "name": "Chettinad Cotton Saree – Mustard Checks",
+      "category": "cotton-sarees",
+      "price": 1299,
+      "originalPrice": 2199,
+      "description": "Breathable Chettinad cotton with bold checks in mustard, black and red, finished with a contrast checked border. A perfect everyday classic.",
+      "images": [
+        "/images/products/kc-ctn-001/1.webp",
+        "/images/products/kc-ctn-001/2.webp",
+        "/images/products/kc-ctn-001/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Pure cotton",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Daily wear, office",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-08-22",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-CTN-002",
+      "slug": "mangalagiri-cotton-saree-indigo-with-nizam-border",
+      "name": "Mangalagiri Cotton Saree – Indigo with Nizam Border",
+      "category": "cotton-sarees",
+      "price": 1499,
+      "originalPrice": null,
+      "description": "Crisp Mangalagiri cotton in deep indigo with fine woven stripes and the signature Nizam zari border. Light, structured and graceful.",
+      "images": [
+        "/images/products/kc-ctn-002/1.webp",
+        "/images/products/kc-ctn-002/2.webp",
+        "/images/products/kc-ctn-002/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Mangalagiri cotton",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Office, casual",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-12-01",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-CTN-003",
+      "slug": "bengal-tant-cotton-saree-off-white-and-red",
+      "name": "Bengal Tant Cotton Saree – Off-White & Red",
+      "category": "cotton-sarees",
+      "price": 999,
+      "originalPrice": 1999,
+      "description": "Featherlight Bengal tant in off-white with tiny red buttas and a classic red vine border – airy, festive and timeless.",
+      "images": [
+        "/images/products/kc-ctn-003/1.webp",
+        "/images/products/kc-ctn-003/2.webp",
+        "/images/products/kc-ctn-003/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Tant cotton",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Festive, daily wear",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-10-30",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-CTN-004",
+      "slug": "kota-doria-cotton-saree-mint-green-leheriya",
+      "name": "Kota Doria Cotton Saree – Mint Green Leheriya",
+      "category": "cotton-sarees",
+      "price": 1149,
+      "originalPrice": null,
+      "description": "Sheer Kota doria cotton in fresh mint with soft leheriya waves in ivory and rose. Breezy and elegant for summer days.",
+      "images": [
+        "/images/products/kc-ctn-004/1.webp",
+        "/images/products/kc-ctn-004/2.webp",
+        "/images/products/kc-ctn-004/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Kota doria cotton",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Casual, summer events",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-CTN-005",
+      "slug": "printed-cotton-saree-coral-bandhani",
+      "name": "Printed Cotton Saree – Coral Bandhani",
+      "category": "cotton-sarees",
+      "price": 749,
+      "originalPrice": 999,
+      "description": "A cheerful coral cotton saree with bandhani-style dot clusters and a contrast maroon border. Soft, easy-care and great value.",
+      "images": [
+        "/images/products/kc-ctn-005/1.webp",
+        "/images/products/kc-ctn-005/2.webp",
+        "/images/products/kc-ctn-005/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Printed cotton",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Daily wear",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-09-02",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-HDL-001",
+      "slug": "pochampally-ikat-handloom-saree-wine-and-ivory",
+      "name": "Pochampally Ikat Handloom Saree – Wine & Ivory",
+      "category": "handloom-sarees",
+      "price": 3899,
+      "originalPrice": 4599,
+      "description": "Hand-woven Pochampally ikat with crisp diamond motifs in ivory on a rich wine base. Each piece carries the gentle irregularities of the loom.",
+      "images": [
+        "/images/products/kc-hdl-001/1.webp",
+        "/images/products/kc-hdl-001/2.webp",
+        "/images/products/kc-hdl-001/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "details": {
+        "fabric": "Handloom silk-cotton ikat",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Festive, office celebrations",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-10-11",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-HDL-002",
+      "slug": "gadwal-handloom-saree-turmeric-with-maroon-pallu",
+      "name": "Gadwal Handloom Saree – Turmeric with Maroon Pallu",
+      "category": "handloom-sarees",
+      "price": 5499,
+      "originalPrice": null,
+      "description": "A traditional Gadwal with a cotton body in turmeric yellow, interlocked silk temple border and a contrast maroon pallu. Pure tradition, woven by hand.",
+      "images": [
+        "/images/products/kc-hdl-002/1.webp",
+        "/images/products/kc-hdl-002/2.webp",
+        "/images/products/kc-hdl-002/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Cotton body, silk border",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Pooja, festive",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-09-18",
+      "updatedAt": "2026-12-09"
+    },
+    {
+      "id": "KC-HDL-003",
+      "slug": "narayanpet-handloom-saree-forest-green-checks",
+      "name": "Narayanpet Handloom Saree – Forest Green Checks",
+      "category": "handloom-sarees",
+      "price": 1999,
+      "originalPrice": null,
+      "description": "Narayanpet handloom in forest green with small woven checks and a red temple border – sturdy, comfortable and full of character.",
+      "images": [
+        "/images/products/kc-hdl-003/1.webp",
+        "/images/products/kc-hdl-003/2.webp",
+        "/images/products/kc-hdl-003/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Handloom cotton",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Daily wear, office",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-21",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-HDL-004",
+      "slug": "uppada-jamdani-handloom-saree-lavender-mist",
+      "name": "Uppada Jamdani Handloom Saree – Lavender Mist",
+      "category": "handloom-sarees",
+      "price": 6499,
+      "originalPrice": 7499,
+      "description": "Featherlight Uppada silk with jamdani-woven gold florals on a dreamy lavender base. An effortless statement for day events.",
+      "images": [
+        "/images/products/kc-hdl-004/1.webp",
+        "/images/products/kc-hdl-004/2.webp",
+        "/images/products/kc-hdl-004/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Uppada silk (jamdani)",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Reception, day weddings",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-12-03",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-HDL-005",
+      "slug": "venkatagiri-handloom-saree-cream-and-gold",
+      "name": "Venkatagiri Handloom Saree – Cream & Gold",
+      "category": "handloom-sarees",
+      "price": 2799,
+      "originalPrice": 4699,
+      "description": "Fine Venkatagiri cotton in soft cream with gold buttas and a gleaming temple border. Understated, airy and elegant.",
+      "images": [
+        "/images/products/kc-hdl-005/1.webp",
+        "/images/products/kc-hdl-005/2.webp",
+        "/images/products/kc-hdl-005/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Venkatagiri cotton with zari",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Festive, pooja",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-08-10",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-DSG-001",
+      "slug": "designer-georgette-saree-wine-sequin-work",
+      "name": "Designer Georgette Saree – Wine Sequin Work",
+      "category": "designer-sarees",
+      "price": 3499,
+      "originalPrice": 5899,
+      "description": "Flowing georgette in deep wine, scattered with hand-finished sequins that catch the light beautifully. Ready for sangeet and evening parties.",
+      "images": [
+        "/images/products/kc-dsg-001/1.webp",
+        "/images/products/kc-dsg-001/2.webp",
+        "/images/products/kc-dsg-001/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "details": {
+        "fabric": "Georgette with sequin work",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Party, sangeet",
+        "care": "Dry clean only."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-08",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-DSG-002",
+      "slug": "organza-designer-saree-blush-pink-floral",
+      "name": "Organza Designer Saree – Blush Pink Floral",
+      "category": "designer-sarees",
+      "price": 2999,
+      "originalPrice": 5999,
+      "description": "Sheer organza in blush pink printed with soft painterly florals and a delicate vine border – modern, romantic and lightweight.",
+      "images": [
+        "/images/products/kc-dsg-002/1.webp",
+        "/images/products/kc-dsg-002/2.webp",
+        "/images/products/kc-dsg-002/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Organza",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Engagement, day functions",
+        "care": "Dry clean only."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-DSG-003",
+      "slug": "chiffon-designer-saree-midnight-navy-shimmer",
+      "name": "Chiffon Designer Saree – Midnight Navy Shimmer",
+      "category": "designer-sarees",
+      "price": 2499,
+      "originalPrice": null,
+      "description": "Midnight navy chiffon with an all-over silver shimmer and a beaded border. Effortlessly glamorous for cocktail evenings.",
+      "images": [
+        "/images/products/kc-dsg-003/1.webp",
+        "/images/products/kc-dsg-003/2.webp",
+        "/images/products/kc-dsg-003/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Chiffon with shimmer",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Cocktail, party",
+        "care": "Dry clean only."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-12-04",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-DSG-004",
+      "slug": "ready-to-wear-pre-draped-saree-sage-green",
+      "name": "Ready-to-Wear Pre-Draped Saree – Sage Green",
+      "category": "designer-sarees",
+      "price": 3899,
+      "originalPrice": 4599,
+      "description": "A pre-pleated, ready-to-wear saree in sage green with fine stripes and a gold zigzag border. Drapes in under a minute.",
+      "images": [
+        "/images/products/kc-dsg-004/1.webp",
+        "/images/products/kc-dsg-004/2.webp",
+        "/images/products/kc-dsg-004/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Satin georgette",
+        "length": "Pre-draped, free size with stitched pleats",
+        "occasion": "Party, office events",
+        "care": "Dry clean only."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-10-05",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-DSG-005",
+      "slug": "party-wear-net-saree-champagne-gold",
+      "name": "Party Wear Net Saree – Champagne Gold",
+      "category": "designer-sarees",
+      "price": 4299,
+      "originalPrice": 5499,
+      "description": "Champagne net saree with gold sequin sprays and a paisley-embroidered border – a radiant pick for receptions.",
+      "images": [
+        "/images/products/kc-dsg-005/1.webp",
+        "/images/products/kc-dsg-005/2.webp",
+        "/images/products/kc-dsg-005/3.webp"
+      ],
+      "availability": "limited",
+      "isNewArrival": false,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Net with sequin embroidery",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Reception, party",
+        "care": "Dry clean only."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-12",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-TRD-001",
+      "slug": "paithani-silk-saree-purple-with-peacock-green-pallu",
+      "name": "Paithani Silk Saree – Purple with Peacock Green Pallu",
+      "category": "traditional-sarees",
+      "price": 9999,
+      "originalPrice": 11999,
+      "description": "A Maharashtrian Paithani in royal purple with gold buttas, a temple border and a contrast peacock-green pallu woven with zari.",
+      "images": [
+        "/images/products/kc-trd-001/1.webp",
+        "/images/products/kc-trd-001/2.webp",
+        "/images/products/kc-trd-001/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "details": {
+        "fabric": "Pure silk with zari",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Wedding, festive",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-09-25",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-TRD-002",
+      "slug": "kerala-kasavu-saree-ivory-and-gold",
+      "name": "Kerala Kasavu Saree – Ivory & Gold",
+      "category": "traditional-sarees",
+      "price": 1799,
+      "originalPrice": 2999,
+      "description": "The iconic Kerala kasavu in natural ivory cotton with a shimmering gold border – serene, classic and perfect for Onam and temple visits.",
+      "images": [
+        "/images/products/kc-trd-002/1.webp",
+        "/images/products/kc-trd-002/2.webp",
+        "/images/products/kc-trd-002/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Cotton with kasavu zari",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Onam, pooja, temple",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-08-15",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-TRD-003",
+      "slug": "bandhani-gharchola-saree-red-and-green",
+      "name": "Bandhani Gharchola Saree – Red & Green",
+      "category": "traditional-sarees",
+      "price": 3299,
+      "originalPrice": null,
+      "description": "A Gujarati gharchola in auspicious red with fine bandhani dots and a deep green border – a cherished choice for ceremonies.",
+      "images": [
+        "/images/products/kc-trd-003/1.webp",
+        "/images/products/kc-trd-003/2.webp",
+        "/images/products/kc-trd-003/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Gaji silk with bandhani",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Wedding rituals, festive",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-10-17",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-TRD-004",
+      "slug": "sambalpuri-ikat-saree-black-and-red",
+      "name": "Sambalpuri Ikat Saree – Black & Red",
+      "category": "traditional-sarees",
+      "price": 4199,
+      "originalPrice": 8399,
+      "description": "Odisha's famous Sambalpuri ikat in striking black with red and white tie-dyed motifs and a temple border. Bold, artistic and rooted in craft.",
+      "images": [
+        "/images/products/kc-trd-004/1.webp",
+        "/images/products/kc-trd-004/2.webp",
+        "/images/products/kc-trd-004/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Sambalpuri cotton ikat",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Festive, cultural events",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-15",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-TRD-005",
+      "slug": "ilkal-saree-indigo-with-maroon-tope-teni-pallu",
+      "name": "Ilkal Saree – Indigo with Maroon Tope Teni Pallu",
+      "category": "traditional-sarees",
+      "price": 2299,
+      "originalPrice": null,
+      "description": "A Karnataka Ilkal saree in indigo cotton with a maroon silk border and the traditional tope teni pallu – sturdy and graceful.",
+      "images": [
+        "/images/products/kc-trd-005/1.webp",
+        "/images/products/kc-trd-005/2.webp",
+        "/images/products/kc-trd-005/3.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Cotton body, silk border",
+        "length": "5.5 m saree + 0.8 m unstitched blouse piece",
+        "occasion": "Pooja, daily wear",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-DRM-001",
+      "slug": "cotton-unstitched-suit-set-indigo-block-print",
+      "name": "Cotton Unstitched Suit Set – Indigo Block Print",
+      "category": "dress-materials",
+      "price": 1199,
+      "originalPrice": 1999,
+      "description": "Hand block-printed indigo cotton top fabric with a plain cotton bottom and a matching printed dupatta. Stitch it your way.",
+      "images": [
+        "/images/products/kc-drm-001/1.webp",
+        "/images/products/kc-drm-001/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Cotton (top & bottom), cotton dupatta",
+        "length": "Top 2.5 m · Bottom 2.5 m · Dupatta 2.25 m",
+        "occasion": "Daily wear, office",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-09-08",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-DRM-002",
+      "slug": "chanderi-silk-dress-material-peach-and-gold",
+      "name": "Chanderi Silk Dress Material – Peach & Gold",
+      "category": "dress-materials",
+      "price": 2199,
+      "originalPrice": 2699,
+      "description": "Lustrous Chanderi silk-cotton in soft peach with gold buttas, paired with an ivory bottom and a coral dupatta with zari border.",
+      "images": [
+        "/images/products/kc-drm-002/1.webp",
+        "/images/products/kc-drm-002/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Chanderi silk-cotton",
+        "length": "Top 2.5 m · Bottom 2.5 m · Dupatta 2.25 m",
+        "occasion": "Festive, family functions",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-26",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-DRM-003",
+      "slug": "banarasi-jacquard-dress-material-royal-blue",
+      "name": "Banarasi Jacquard Dress Material – Royal Blue",
+      "category": "dress-materials",
+      "price": 2899,
+      "originalPrice": null,
+      "description": "A royal blue Banarasi jacquard top fabric woven with gold florals, a mustard silk bottom and a coordinated dupatta.",
+      "images": [
+        "/images/products/kc-drm-003/1.webp",
+        "/images/products/kc-drm-003/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "details": {
+        "fabric": "Banarasi jacquard",
+        "length": "Top 2.5 m · Bottom 2.5 m · Dupatta 2.25 m",
+        "occasion": "Wedding guest, festive",
+        "care": "Dry clean only. Store folded in a muslin cloth."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-10-09",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-DRM-004",
+      "slug": "lawn-cotton-dress-material-lemon-floral",
+      "name": "Lawn Cotton Dress Material – Lemon Floral",
+      "category": "dress-materials",
+      "price": 899,
+      "originalPrice": 1199,
+      "description": "Soft lawn cotton in sunny lemon with a fresh floral print, a plain ivory bottom and a light pink dupatta. Summer-ready comfort.",
+      "images": [
+        "/images/products/kc-drm-004/1.webp",
+        "/images/products/kc-drm-004/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Lawn cotton",
+        "length": "Top 2.5 m · Bottom 2.5 m · Dupatta 2.25 m",
+        "occasion": "Casual, daily wear",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-DRM-005",
+      "slug": "pashmina-blend-winter-suit-maroon-kani",
+      "name": "Pashmina Blend Winter Suit – Maroon Kani",
+      "category": "dress-materials",
+      "price": 3499,
+      "originalPrice": 3999,
+      "description": "A warm pashmina-blend suit set in maroon with kani-style paisley weaving, a charcoal bottom and a matching woven shawl-dupatta.",
+      "images": [
+        "/images/products/kc-drm-005/1.webp",
+        "/images/products/kc-drm-005/2.webp"
+      ],
+      "availability": "limited",
+      "isNewArrival": false,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Pashmina blend",
+        "length": "Top 2.5 m · Bottom 2.5 m · Dupatta 2.25 m",
+        "occasion": "Winter festive",
+        "care": "Dry clean only."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-10-28",
+      "updatedAt": "2026-12-09"
+    },
+    {
+      "id": "KC-WMN-001",
+      "slug": "rayon-printed-kurti-teal-floral",
+      "name": "Rayon Printed Kurti – Teal Floral",
+      "category": "womens-fashion",
+      "price": 699,
+      "originalPrice": 1199,
+      "description": "A comfortable straight-cut rayon kurti in teal with a cheerful yellow floral print and contrast cuffs. Easy everyday style.",
+      "images": [
+        "/images/products/kc-wmn-001/1.webp",
+        "/images/products/kc-wmn-001/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Rayon",
+        "length": "Knee length · Sizes S–XXL",
+        "occasion": "Daily wear, college, office",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-09-12",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-WMN-002",
+      "slug": "anarkali-kurta-maroon-with-gold-yoke",
+      "name": "Anarkali Kurta – Maroon with Gold Yoke",
+      "category": "womens-fashion",
+      "price": 1899,
+      "originalPrice": 2499,
+      "description": "A flared Anarkali in deep maroon with a gold-embellished yoke, zari waistband and a woven hem border. Festive elegance made easy.",
+      "images": [
+        "/images/products/kc-wmn-002/1.webp",
+        "/images/products/kc-wmn-002/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": true,
+      "details": {
+        "fabric": "Silk blend",
+        "length": "Floor length · Sizes S–XXL",
+        "occasion": "Festive, wedding guest",
+        "care": "Dry clean recommended."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-02",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-WMN-003",
+      "slug": "cotton-straight-kurta-mustard-block-print",
+      "name": "Cotton Straight Kurta – Mustard Block Print",
+      "category": "womens-fashion",
+      "price": 849,
+      "originalPrice": null,
+      "description": "Pure cotton straight kurta in mustard with traditional block-printed motifs and a maroon border. Breathable and smart.",
+      "images": [
+        "/images/products/kc-wmn-003/1.webp",
+        "/images/products/kc-wmn-003/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Cotton",
+        "length": "Calf length · Sizes S–XXL",
+        "occasion": "Office, casual",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-24",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-WMN-004",
+      "slug": "festive-lehenga-choli-rani-pink",
+      "name": "Festive Lehenga Choli – Rani Pink",
+      "category": "womens-fashion",
+      "price": 5999,
+      "originalPrice": 7499,
+      "description": "A twirl-worthy rani pink lehenga with gold buttas and a broad temple border, paired with a matching blouse. Dupatta included.",
+      "images": [
+        "/images/products/kc-wmn-004/1.webp",
+        "/images/products/kc-wmn-004/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Art silk",
+        "length": "Semi-stitched lehenga · Unstitched blouse · Dupatta",
+        "occasion": "Wedding, sangeet",
+        "care": "Dry clean only."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-10-24",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-WMN-005",
+      "slug": "chikankari-kurta-powder-blue",
+      "name": "Chikankari Kurta – Powder Blue",
+      "category": "womens-fashion",
+      "price": 1499,
+      "originalPrice": null,
+      "description": "Lucknowi-style chikankari embroidery in white thread on a soft powder-blue cotton kurta. Delicate, cool and graceful.",
+      "images": [
+        "/images/products/kc-wmn-005/1.webp",
+        "/images/products/kc-wmn-005/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Cotton with chikankari",
+        "length": "Calf length · Sizes S–XXL",
+        "occasion": "Day events, casual",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-WMN-006",
+      "slug": "georgette-anarkali-gown-bottle-green",
+      "name": "Georgette Anarkali Gown – Bottle Green",
+      "category": "womens-fashion",
+      "price": 2799,
+      "originalPrice": 3299,
+      "description": "A floor-length georgette Anarkali gown in bottle green with delicate gold sequins and a zari waistband.",
+      "images": [
+        "/images/products/kc-wmn-006/1.webp",
+        "/images/products/kc-wmn-006/2.webp"
+      ],
+      "availability": "out_of_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Georgette",
+        "length": "Floor length · Sizes S–XL",
+        "occasion": "Party, reception",
+        "care": "Dry clean only."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-09-30",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-KID-001",
+      "slug": "girls-pattu-pavadai-magenta-and-gold",
+      "name": "Girls Pattu Pavadai – Magenta & Gold",
+      "category": "kids-fashion",
+      "price": 1299,
+      "originalPrice": 1599,
+      "description": "A traditional silk pattu pavadai (langa) for little girls in magenta with gold buttas and a broad temple border. Festival favourite.",
+      "images": [
+        "/images/products/kc-kid-001/1.webp",
+        "/images/products/kc-kid-001/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Art silk",
+        "length": "Ages 1–12 years",
+        "occasion": "Festive, pooja",
+        "care": "Dry clean recommended."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-09-20",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-KID-002",
+      "slug": "girls-party-frock-peach-floral",
+      "name": "Girls Party Frock – Peach Floral",
+      "category": "kids-fashion",
+      "price": 899,
+      "originalPrice": null,
+      "description": "A sweet peach party frock with white florals, puff sleeves and a satin bow at the waist. Soft cotton lining for comfort.",
+      "images": [
+        "/images/products/kc-kid-002/1.webp",
+        "/images/products/kc-kid-002/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Cotton blend with lining",
+        "length": "Ages 1–8 years",
+        "occasion": "Birthday, party",
+        "care": "Gentle hand wash in cold water. Dry in shade."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-23",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-KID-003",
+      "slug": "boys-kurta-pyjama-set-mustard-silk-blend",
+      "name": "Boys Kurta Pyjama Set – Mustard Silk Blend",
+      "category": "kids-fashion",
+      "price": 999,
+      "originalPrice": 1299,
+      "description": "A smart mustard kurta in silk blend with a maroon mandarin collar, contrast buttons and a comfortable cotton pyjama.",
+      "images": [
+        "/images/products/kc-kid-003/1.webp",
+        "/images/products/kc-kid-003/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": false,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Silk blend kurta, cotton pyjama",
+        "length": "Ages 1–12 years",
+        "occasion": "Festive, weddings",
+        "care": "Gentle hand wash or dry clean."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-10-27",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-KID-004",
+      "slug": "girls-lehenga-choli-sky-blue-mirror-work",
+      "name": "Girls Lehenga Choli – Sky Blue Mirror Work",
+      "category": "kids-fashion",
+      "price": 1599,
+      "originalPrice": null,
+      "description": "A pretty sky-blue lehenga choli with mirror-style sparkle and a pink zari border – made for twirls at every celebration.",
+      "images": [
+        "/images/products/kc-kid-004/1.webp",
+        "/images/products/kc-kid-004/2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Silk blend",
+        "length": "Ages 2–12 years",
+        "occasion": "Festive, party",
+        "care": "Dry clean recommended."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "id": "KC-KID-005",
+      "slug": "boys-festive-kurta-set-maroon-jacquard",
+      "name": "Boys Festive Kurta Set – Maroon Jacquard",
+      "category": "kids-fashion",
+      "price": 1199,
+      "originalPrice": null,
+      "description": "A festive maroon jacquard kurta with gold motifs, gold button placket and an ivory pyjama. Dapper and comfortable.",
+      "images": [
+        "/images/products/kc-kid-005/1.webp",
+        "/images/products/kc-kid-005/2.webp"
+      ],
+      "availability": "limited",
+      "isNewArrival": false,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "Jacquard kurta, cotton pyjama",
+        "length": "Ages 1–12 years",
+        "occasion": "Festive, weddings",
+        "care": "Dry clean recommended."
+      },
+      "tags": [],
+      "isDemo": true,
+      "createdAt": "2026-11-10",
+      "updatedAt": "2026-12-08"
+    }
+  ]
+}

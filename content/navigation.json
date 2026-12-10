@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "header": [
+    {
+      "label": "New Arrivals",
+      "href": "/collections/new-arrivals"
+    },
+    {
+      "label": "Trending",
+      "href": "/collections/trending"
+    },
+    {
+      "label": "Best Sellers",
+      "href": "/collections/best-sellers"
+    },
+    {
+      "label": "Under ₹1,999",
+      "href": "/collections/affordable"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    }
+  ],
+  "footer": {
+    "collections": [
+      {
+        "label": "New Arrivals",
+        "href": "/collections/new-arrivals"
+      },
+      {
+        "label": "Trending Now",
+        "href": "/collections/trending"
+      },
+      {
+        "label": "Best Sellers",
+        "href": "/collections/best-sellers"
+      },
+      {
+        "label": "Under ₹1,999",
+        "href": "/collections/affordable"
+      },
+      {
+        "label": "All Products",
+        "href": "/shop"
+      }
+    ],
+    "help": [
+      {
+        "label": "About Us",
+        "href": "/about"
+      },
+      {
+        "label": "Contact & WhatsApp",
+        "href": "/contact"
+      },
+      {
+        "label": "My Wishlist",
+        "href": "/wishlist"
+      },
+      {
+        "label": "Search",
+        "href": "/search"
+      }
+    ]
+  }
+}

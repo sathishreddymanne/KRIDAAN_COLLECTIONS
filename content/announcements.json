@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "enabled": true,
+  "style": "maroon",
+  "rotateSeconds": 5,
+  "messages": [
+    {
+      "id": "msg-1",
+      "enabled": true,
+      "text": "Retail & wholesale prices · Order easily on WhatsApp",
+      "href": "",
+      "start": null,
+      "end": null
+    }
+  ]
+}
