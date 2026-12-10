@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-10T09:22:30.302Z",
+  "updatedAt": "2026-12-10T09:23:55.847Z",
   "products": [
     {
       "id": "KC-KID-006",
@@ -12,7 +12,8 @@
       "originalPrice": 299,
       "description": "Good for keys",
       "images": [
-        "/images/products/kc-kid-006/mxhcligj-1.webp"
+        "/images/products/kc-kid-006/mxhcligj-1.webp",
+        "/images/products/kc-kid-006/mxhco6kl-2.webp"
       ],
       "availability": "limited",
       "isNewArrival": true,
@@ -23,7 +24,8 @@
       "tags": [],
       "isDemo": false,
       "createdAt": "2026-12-10",
-      "updatedAt": "2026-12-10"
+      "updatedAt": "2026-12-10",
+      "fabricType": "Rayon"
     },
     {
       "id": "KC-SLK-008",
