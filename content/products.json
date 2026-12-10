@@ -1,8 +1,30 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-10T09:27:07.420Z",
+  "updatedAt": "2026-12-10T09:34:35.734Z",
   "products": [
+    {
+      "id": "KC-DRM-006",
+      "slug": "crocs",
+      "name": "Crocs",
+      "category": "dress-materials",
+      "price": 1999,
+      "originalPrice": 2999,
+      "description": "Nice for casual",
+      "images": [
+        "/images/products/kc-drm-006/mxhd1wb9-1.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "details": {},
+      "tags": [],
+      "isDemo": false,
+      "createdAt": "2026-12-10",
+      "updatedAt": "2026-12-10"
+    },
     {
       "id": "KC-KID-006",
       "slug": "key-chain",
