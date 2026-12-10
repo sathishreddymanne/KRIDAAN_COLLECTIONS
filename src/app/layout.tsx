@@ -67,6 +67,9 @@ export const viewport: Viewport = {
   themeColor: "#5e0a19",
   width: "device-width",
   initialScale: 1,
+  // no accidental whole-page pinch/double-tap zoom; product photos zoom in their own viewer
+  maximumScale: 1,
+  userScalable: false,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
