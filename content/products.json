@@ -1,8 +1,30 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-10T09:34:35.734Z",
+  "updatedAt": "2026-12-10T10:33:31.068Z",
   "products": [
+    {
+      "id": "KC-KID-007",
+      "slug": "kids-dress",
+      "name": "kids dress",
+      "category": "kids-fashion",
+      "price": 499,
+      "originalPrice": 799,
+      "description": "~2 to 4 years babies",
+      "images": [
+        "/images/products/kc-kid-007/mxhf5o6z-1.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {},
+      "tags": [],
+      "isDemo": false,
+      "createdAt": "2026-12-10",
+      "updatedAt": "2026-12-10"
+    },
     {
       "id": "KC-DRM-006",
       "slug": "crocs",
