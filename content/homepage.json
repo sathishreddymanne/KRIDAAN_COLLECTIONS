@@ -40,6 +40,23 @@
       "background": "plain"
     },
     {
+      "id": "new-arrivals",
+      "type": "products",
+      "enabled": true,
+      "eyebrow": "Fresh from the looms",
+      "title": "New Arrivals",
+      "text": "",
+      "background": "plain",
+      "source": {
+        "collection": "new-arrivals",
+        "category": null,
+        "tag": null,
+        "productIds": []
+      },
+      "limit": 8,
+      "link": "/collections/new-arrivals"
+    },
+    {
       "id": "featured",
       "type": "featured",
       "enabled": true,
@@ -84,23 +101,6 @@
       },
       "limit": 8,
       "link": "/collections/trending"
-    },
-    {
-      "id": "new-arrivals",
-      "type": "products",
-      "enabled": true,
-      "eyebrow": "Fresh from the looms",
-      "title": "New Arrivals",
-      "text": "",
-      "background": "plain",
-      "source": {
-        "collection": "new-arrivals",
-        "category": null,
-        "tag": null,
-        "productIds": []
-      },
-      "limit": 8,
-      "link": "/collections/new-arrivals"
     },
     {
       "id": "best-sellers",
