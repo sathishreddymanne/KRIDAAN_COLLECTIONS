@@ -1,12 +1,12 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-10T10:36:12.038Z",
+  "updatedAt": "2026-12-10T10:37:17.205Z",
   "products": [
     {
       "id": "KC-KID-007",
-      "slug": "kids-dress",
-      "name": "kids dress",
+      "slug": "kids-dress-testing",
+      "name": "kids dress (testing)",
       "category": "kids-fashion",
       "price": 499,
       "originalPrice": 799,
