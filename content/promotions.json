@@ -3,7 +3,7 @@
   "promotions": [
     {
       "id": "offer-sarees",
-      "enabled": false,
+      "enabled": true,
       "title": "Sarees",
       "subtitle": "",
       "discount": 50,
