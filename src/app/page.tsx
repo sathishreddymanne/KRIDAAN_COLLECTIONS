@@ -56,7 +56,7 @@ function Section({ section: s }: { section: HomeSection }) {
           <CategoryShowcase />
         </Wrap>
       ) : (
-        <CategoryStrip tabs={s.tabs} />
+        <CategoryStrip tabs={s.tabs} tabLabels={s.tabLabels} allLabel={s.allLabel} />
       );
     case "offers":
       return <OfferTiles />;

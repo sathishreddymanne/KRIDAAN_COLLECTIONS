@@ -152,7 +152,7 @@ export interface Testimonial {
 
 export type HomeSection =
   | (SectionBase & { type: "hero" })
-  | (SectionBase & { type: "categories"; style: "strip" | "arches"; /** up to 3 big tabs after "All" */ tabs?: string[] })
+  | (SectionBase & { type: "categories"; style: "strip" | "arches"; /** up to 3 big tabs after "All" */ tabs?: string[]; /** names shown on those tabs (blank = category name) */ tabLabels?: string[]; /** name of the first tab */ allLabel?: string })
   | (SectionBase & { type: "offers" })
   | (SectionBase & { type: "featured"; cards: FeaturedCollection[] })
   | (SectionBase & { type: "products"; source: ProductSource; limit: number; link: string })

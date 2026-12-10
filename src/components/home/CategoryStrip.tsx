@@ -7,17 +7,20 @@ import type { Category } from "@/types/catalog";
  * App-style category bar right under the banner:
  *  1) big tabs  – All · Sarees · Women · Kids
  *  2) a scrollable row of round category icons
- * Names and photos come from content/categories.json (editable in the admin).
+ * Names and photos come from content/categories.json (editable in the admin);
+ * the big tabs can have their own short names (homepage.json → tabLabels / allLabel).
  */
 /** "Women's Fashion" → "Women", "Kids Fashion" → "Kids" (short tab labels) */
 const short = (name: string) => name.replace(/(['’]s)? Fashion$/i, "") || name;
 
-export function CategoryStrip({ tabs: tabSlugs }: { tabs?: string[] } = {}) {
-  const chosen = (tabSlugs ?? []).map((s) => getCategory(s)).filter((c): c is Category => !!c);
-  const top = (chosen.length ? chosen : topCategories).slice(0, 3);
+export function CategoryStrip({ tabs: tabSlugs, tabLabels = [], allLabel }: { tabs?: string[]; tabLabels?: string[]; allLabel?: string } = {}) {
+  const chosen = (tabSlugs ?? [])
+    .map((s, i) => ({ c: getCategory(s), label: tabLabels[i]?.trim() ?? "" }))
+    .filter((x): x is { c: Category; label: string } => !!x.c);
+  const top = (chosen.length ? chosen : topCategories.map((c) => ({ c, label: "" }))).slice(0, 3);
   const tabs = [
-    { label: "All", href: "/shop", image: getCategoryImage(leafCategories[0] ?? top[0]), active: true },
-    ...top.map((c) => ({ label: short(c.name), href: `/category/${c.slug}`, image: getCategoryImage(c), active: false })),
+    { label: allLabel?.trim() || "All", href: "/shop", image: getCategoryImage(leafCategories[0] ?? top[0].c), active: true },
+    ...top.map(({ c, label }) => ({ label: label || short(c.name), href: `/category/${c.slug}`, image: getCategoryImage(c), active: false })),
   ];
 
   return (
