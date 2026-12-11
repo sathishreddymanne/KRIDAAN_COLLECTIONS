@@ -6,6 +6,7 @@ import { createPortal } from "react-dom";
 import { useIsClient } from "@/lib/wishlist";
 import { ChevronRight, Info, ShoppingCart, Menu, MessageCircle, Search, Sparkles, X } from "lucide-react";
 import { Logo } from "./Logo";
+import { OPEN_SEARCH_EVENT } from "./MobileSearch";
 
 interface Props {
   categories: { slug: string; name: string; child?: boolean }[];
@@ -82,13 +83,16 @@ export function MobileMenu({ categories }: Props) {
           </div>
 
           <nav className="flex-1 overflow-y-auto px-4 py-4" aria-label="Mobile">
-            <Link
-              href="/search"
-              onClick={close}
-              className="ui-glass-input mb-4 flex h-12 items-center gap-3 rounded-full border border-cream-300 bg-white px-4 text-muted"
+            <button
+              type="button"
+              onClick={() => {
+                close();
+                window.dispatchEvent(new Event(OPEN_SEARCH_EVENT));
+              }}
+              className="ui-glass-input mb-4 flex h-12 w-full items-center gap-3 rounded-full border border-cream-300 bg-white px-4 text-left text-muted"
             >
               <Search className="size-5 text-maroon-700" aria-hidden="true" /> Search products
-            </Link>
+            </button>
 
             <p className="mb-2 px-1 text-xs font-medium uppercase tracking-[0.2em] text-gold-600">Shop by category</p>
             <ul className="ui-glass mb-5 divide-y divide-cream-200 rounded-2xl border border-cream-200 bg-cream-50">

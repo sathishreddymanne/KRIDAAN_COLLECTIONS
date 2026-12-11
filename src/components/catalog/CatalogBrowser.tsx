@@ -19,6 +19,8 @@ interface Props {
   categories?: { slug: string; name: string }[];
   showSearch?: boolean;
   autoFocusSearch?: boolean;
+  /** hide the in-page search box once there is a query (the header box already shows it) */
+  compactSearch?: boolean;
   emptyTitle?: string;
 }
 
@@ -101,7 +103,7 @@ interface ViewProps extends Props {
   pending?: boolean;
 }
 
-function CatalogView({ products, categories, showSearch = true, autoFocusSearch, params, onChange, pending, emptyTitle }: ViewProps) {
+function CatalogView({ products, categories, showSearch = true, autoFocusSearch, compactSearch, params, onChange, pending, emptyTitle }: ViewProps) {
   const [text, setText] = useState(params.q);
   const [syncedQ, setSyncedQ] = useState(params.q);
   const [limit, setLimit] = useState(PAGE_SIZE);
@@ -180,7 +182,8 @@ function CatalogView({ products, categories, showSearch = true, autoFocusSearch,
             set({ q: text });
             inputRef.current?.blur();
           }}
-          className="relative mb-4"
+          // header search covers phones/tablets (md) and wide screens (xl); lg only has an icon
+          className={cn("relative mb-4", compactSearch && params.q && "hidden lg:block xl:hidden")}
         >
           <label htmlFor="catalog-search" className="sr-only">
             Search products

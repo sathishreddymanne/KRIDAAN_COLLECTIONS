@@ -75,8 +75,14 @@ function editDistance(a: string, b: string, max: number): number {
 /** How many typos a word of this length may have. */
 const allowedTypos = (len: number) => (len <= 3 ? 0 : len <= 7 ? 1 : 2);
 
-const wordCache = new WeakMap<ProductSummary, string[]>();
-function wordsOf(p: ProductSummary): string[] {
+/** Anything that can be searched: products, categories… */
+interface Searchable {
+  id: string;
+  searchText: string;
+}
+
+const wordCache = new WeakMap<Searchable, string[]>();
+function wordsOf(p: Searchable): string[] {
   let words = wordCache.get(p);
   if (!words) {
     words = [...new Set(p.searchText.split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 1).map(singular))];
@@ -89,7 +95,7 @@ function wordsOf(p: ProductSummary): string[] {
  * How well one search word matches a product: 3 = exact text, 2 = small typo,
  * 1 = a product word hidden inside the search word ("shkids" → "kids"), 0 = no match.
  */
-function tokenScore(p: ProductSummary, t: string): number {
+function tokenScore(p: Searchable, t: string): number {
   if (p.searchText.includes(t)) return 3;
   const typos = allowedTypos(t.length);
   let best = 0;
@@ -105,7 +111,7 @@ function tokenScore(p: ProductSummary, t: string): number {
 }
 
 /** Relevance of a product for the search words: all words must match; null = not a match. */
-function relevance(p: ProductSummary, tokens: string[], needAll: boolean): number | null {
+function relevance(p: Searchable, tokens: string[], needAll: boolean): number | null {
   let total = 0;
   let hits = 0;
   for (const t of tokens) {
@@ -119,6 +125,22 @@ function relevance(p: ProductSummary, tokens: string[], needAll: boolean): numbe
 
 function featuredScore(p: ProductSummary): number {
   return (p.availability === "out_of_stock" ? -100 : 0) + (p.isFeatured ? 4 : 0) + (p.isTrending ? 2 : 0) + (p.isBestSeller ? 1 : 0);
+}
+
+/**
+ * Items matching the search text, best first (typos allowed). If nothing matches
+ * every word, items matching any word are returned instead.
+ */
+export function rankBySearch<T extends Searchable>(items: T[], q: string): T[] {
+  const tokens = tokenize(q);
+  if (!tokens.length) return [];
+  for (const needAll of [true, false]) {
+    const scored = items
+      .map((item, i) => ({ item, i, r: relevance(item, tokens, needAll) }))
+      .filter((x): x is { item: T; i: number; r: number } => x.r != null);
+    if (scored.length || tokens.length === 1) return scored.sort((a, b) => b.r - a.r || a.i - b.i).map((x) => x.item);
+  }
+  return [];
 }
 
 export function filterProducts(products: ProductSummary[], params: CatalogParams): ProductSummary[] {
@@ -166,3 +188,6 @@ export function filterProducts(products: ProductSummary[], params: CatalogParams
       return list.sort((a, b) => rel(a, b) || featuredScore(b) - featuredScore(a) || tie(a, b));
   }
 }
+
+/** Shown on the search screen before the shopper types. */
+export const POPULAR_SEARCHES = ["Kanchipuram", "Silk", "Cotton", "Handloom", "Kurti", "Lehenga", "Banarasi", "Kids"];

@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { ChevronDown, Search } from "lucide-react";
-import { categories, childrenOf, topCategories } from "@/lib/catalog";
+import { categories, childrenOf, getAllProducts, sortFeatured, summaries, topCategories } from "@/lib/catalog";
 import { appearance, navigation } from "@/lib/content";
 import Image from "next/image";
 import logoImage from "../../../public/images/brand/kridaan-logo-mark.webp";
 import { HeaderSearch } from "./HeaderSearch";
 import { WishlistLink } from "./WishlistLink";
 import { MobileMenu } from "./MobileMenu";
+import { MobileSearch } from "./MobileSearch";
 
 // "Shop" dropdown: each top category with subcategories gets a column; the rest share one.
 const withKids = topCategories.filter((t) => childrenOf(t.slug).length);
@@ -16,6 +17,17 @@ const megaGroups = [
   ...(alone.length ? [{ title: withKids.length ? "More to explore" : "Categories", href: "/shop", items: alone }] : []),
 ];
 const menuCategories = categories.map((c) => ({ slug: c.slug, name: c.name, child: Boolean(c.parent) }));
+// lightweight lists for the phone search suggestions
+const suggestProducts = summaries(sortFeatured(getAllProducts())).map((p) => ({
+  id: p.id,
+  slug: p.slug,
+  name: p.name,
+  image: p.image,
+  price: p.price,
+  categoryName: p.categoryName,
+  searchText: p.searchText,
+}));
+const suggestCategories = categories.map((c) => ({ id: c.slug, name: c.name, searchText: c.name.toLowerCase() }));
 const mainNav = [{ label: "Shop", href: "/shop", mega: true as const }, ...navigation.header];
 
 export function Header() {
@@ -97,7 +109,7 @@ export function Header() {
 
         <div className="flex min-w-0 items-center justify-end gap-1 md:col-start-3 md:gap-2">
           {/* Phones: a bright rounded search box right next to the logo */}
-          <HeaderSearch id="search-mobile" tone="header" placeholder="Search…" className="min-w-0 flex-1 md:hidden" />
+          <MobileSearch products={suggestProducts} categories={suggestCategories} className="flex-1 md:hidden" />
           <HeaderSearch className="hidden w-56 md:block lg:hidden xl:block xl:w-60" />
           <Link
             href="/search"
