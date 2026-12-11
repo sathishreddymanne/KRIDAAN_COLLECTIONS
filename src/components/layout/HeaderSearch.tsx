@@ -1,3 +1,5 @@
+"use client";
+
 import Form from "next/form";
 import { Search } from "lucide-react";
 import { cn } from "@/lib/format";
@@ -17,7 +19,16 @@ interface Props {
 export function HeaderSearch({ className, size = "md", placeholder = "Search sarees, kurtis, colours…", defaultValue, id, tone = "default" }: Props) {
   const inputId = id ?? `search-${size}`;
   return (
-    <Form action="/search" role="search" className={cn("relative", className)}>
+    <Form
+      action="/search"
+      role="search"
+      className={cn("relative", className)}
+      // close the phone keyboard once the search is sent
+      onSubmit={(e) => {
+        const input = e.currentTarget.querySelector("input");
+        input?.blur();
+      }}
+    >
       <label htmlFor={inputId} className="sr-only">
         Search products
       </label>
