@@ -88,7 +88,7 @@
     {
       "id": "trending",
       "type": "products",
-      "enabled": true,
+      "enabled": false,
       "eyebrow": "Most loved this season",
       "title": "Trending Sarees",
       "text": "",
@@ -105,7 +105,7 @@
     {
       "id": "best-sellers",
       "type": "products",
-      "enabled": true,
+      "enabled": false,
       "eyebrow": "Customer favourites",
       "title": "Best Sellers",
       "text": "",
@@ -122,7 +122,7 @@
     {
       "id": "special-offers",
       "type": "promotions",
-      "enabled": true,
+      "enabled": false,
       "eyebrow": "Limited time",
       "title": "Special Offers",
       "text": "",
@@ -131,7 +131,7 @@
     {
       "id": "affordable",
       "type": "affordable",
-      "enabled": true,
+      "enabled": false,
       "eyebrow": "Affordable Collections",
       "title": "Beautiful styles under ₹1,999",
       "text": "",
