@@ -3,7 +3,7 @@ import { SITE_URL } from "@/config/site";
 import { categories, collections, getAllProducts } from "@/lib/catalog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes = ["", "/shop", "/about", "/contact"].map((p) => ({ url: `${SITE_URL}${p}`, changeFrequency: "weekly" as const, priority: p ? 0.6 : 1 }));
+  const staticRoutes = ["", "/shop", "/categories", "/about", "/contact"].map((p) => ({ url: `${SITE_URL}${p}`, changeFrequency: "weekly" as const, priority: p ? 0.6 : 1 }));
   return [
     ...staticRoutes,
     ...categories.map((c) => ({ url: `${SITE_URL}/category/${c.slug}`, changeFrequency: "weekly" as const, priority: 0.8 })),

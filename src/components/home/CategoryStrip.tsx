@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { getCategory, getCategoryImage, leafCategories, topCategories } from "@/lib/catalog";
 import type { Category } from "@/types/catalog";
+import { AutoScrollRow } from "@/components/ui/AutoScrollRow";
 
 /**
  * App-style category bar right under the banner:
@@ -46,10 +47,10 @@ export function CategoryStrip({ tabs: tabSlugs, tabLabels = [], allLabel }: { ta
         ))}
       </ul>
 
-      {/* 2. round category icons */}
-      <ul className="no-scrollbar container-page mt-2 flex snap-x gap-3.5 overflow-x-auto scroll-px-4 pt-2.5 pb-3.5 sm:gap-5 md:justify-center md:pb-5">
+      {/* 2. round category icons – drift slowly so shoppers see there are more */}
+      <AutoScrollRow label="Categories" className="mt-2 pb-3.5 pt-2.5 md:pb-5" listClassName="gap-3.5 sm:gap-5">
         {leafCategories.map((c) => (
-          <li key={c.slug} className="w-[4.6rem] shrink-0 snap-start sm:w-[5.5rem]">
+          <li key={c.slug} className="w-[4.6rem] shrink-0 first:ml-4 sm:w-[5.5rem] sm:first:ml-6">
             <Link href={`/category/${c.slug}`} className="group flex flex-col items-center text-center">
               <span className="relative block size-[4.1rem] overflow-hidden rounded-full border-2 border-gold-300/80 bg-cream-100 p-[2px] shadow-soft transition group-hover:border-gold-500 sm:size-[4.75rem]">
                 <span className="relative block size-full overflow-hidden rounded-full">
@@ -60,7 +61,7 @@ export function CategoryStrip({ tabs: tabSlugs, tabLabels = [], allLabel }: { ta
             </Link>
           </li>
         ))}
-      </ul>
+      </AutoScrollRow>
     </nav>
   );
 }

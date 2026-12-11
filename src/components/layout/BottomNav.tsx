@@ -11,9 +11,9 @@ import { cn } from "@/lib/format";
 
 const items = [
   { label: "Home", href: "/", icon: Home, match: (p: string) => p === "/" },
-  { label: "Shop", href: "/shop", icon: LayoutGrid, match: (p: string) => /^\/(shop|category|collections|product)/.test(p) },
-  { label: "Cart", href: "/cart", icon: ShoppingCart, match: (p: string) => p.startsWith("/cart") },
+  { label: "Category", href: "/categories", icon: LayoutGrid, match: (p: string) => /^\/(categories|category|shop|collections|offers|product|search)/.test(p) },
 ];
+const cart = { label: "Cart", href: "/cart", icon: ShoppingCart, match: (p: string) => p.startsWith("/cart") };
 
 function Bar({ pathname }: { pathname: string | null }) {
   return (
@@ -55,6 +55,28 @@ function Bar({ pathname }: { pathname: string | null }) {
             WhatsApp
           </a>
         </li>
+        {[cart].map(({ label, href, icon: Icon, match }) => {
+          const active = pathname ? match(pathname) : false;
+          return (
+            <li key={href}>
+              <Link
+                href={href}
+                aria-current={active ? "page" : undefined}
+                className={cn(
+                  "ui-bottomnav-item relative flex h-full flex-col items-center justify-center gap-1 text-[0.68rem] font-medium transition",
+                  active ? "text-maroon-700" : "text-muted",
+                )}
+              >
+                {active && <span className="ui-bottomnav-indicator absolute top-0 h-0.5 w-8 rounded-full bg-gold-500" aria-hidden="true" />}
+                <span className="relative">
+                  <Icon className="size-[22px]" strokeWidth={active ? 2 : 1.6} aria-hidden="true" />
+                  {label === "Cart" && <WishlistCountBadge className="-right-2.5 -top-1.5" />}
+                </span>
+                {label}
+              </Link>
+            </li>
+          );
+        })}
       </ul>
     </nav>
   );
