@@ -174,7 +174,7 @@
     {
       "id": "womens-fashion",
       "type": "products",
-      "enabled": true,
+      "enabled": false,
       "eyebrow": "Kurtis · Anarkalis · Lehengas",
       "title": "Women's Fashion",
       "text": "",
@@ -191,7 +191,7 @@
     {
       "id": "kids-fashion",
       "type": "products",
-      "enabled": true,
+      "enabled": false,
       "eyebrow": "Little ones, big celebrations",
       "title": "Kids Fashion",
       "text": "",
@@ -208,7 +208,7 @@
     {
       "id": "about",
       "type": "about",
-      "enabled": true,
+      "enabled": false,
       "eyebrow": "",
       "title": "About us",
       "text": "",
@@ -227,7 +227,7 @@
     {
       "id": "contact",
       "type": "contact",
-      "enabled": true,
+      "enabled": false,
       "eyebrow": "",
       "title": "Order on WhatsApp",
       "text": "",
