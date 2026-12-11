@@ -1,8 +1,33 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-11T09:16:37.847Z",
+  "updatedAt": "2026-12-11T10:23:03.974Z",
   "products": [
+    {
+      "id": "KC-SAR-001",
+      "slug": "mi-compact-power-bank-20000-mah",
+      "name": "Mi compact power Bank 20000 mah",
+      "category": "sarees",
+      "price": 1999,
+      "originalPrice": 3499,
+      "description": "Fast charging, 3 hr full charge",
+      "images": [
+        "/images/products/kc-sar-001/mxiu82zo-1.webp",
+        "/images/products/kc-sar-001/mxiu82zo-2.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": true,
+      "isBestSeller": true,
+      "isFeatured": false,
+      "details": {},
+      "tags": [
+        "special-offer"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
+    },
     {
       "id": "KC-KID-007",
       "slug": "kids-dress-testing",
