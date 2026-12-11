@@ -2,20 +2,17 @@
   "$schema": "./schema/site.schema.json",
   "version": 1,
   "_readme": "Business details for the whole website. Fill the empty \"\" values whenever you are ready – every empty value shows as 'To be updated' on the site and appears automatically once filled. See docs/CONTENT-GUIDE.md.",
-
   "brand": {
     "name": "KRIDAAN Collections",
     "tagline": "Tradition Woven with Elegance",
     "description": "KRIDAAN Collections is a family-run Indian ethnic fashion boutique offering silk, cotton, handloom and designer sarees, dress materials, women's and kids fashion at affordable and wholesale prices.",
     "logo": "/images/brand/kridaan-logo.webp"
   },
-
   "contact": {
-    "whatsappNumber": "919962190407",
+    "whatsappNumber": "918639595860",
     "phone": "",
     "email": ""
   },
-
   "address": {
     "line1": "",
     "line2": "",
@@ -26,9 +23,7 @@
     "country": "India",
     "mapUrl": ""
   },
-
   "businessHours": "",
-
   "social": {
     "instagram": "",
     "facebook": "",
