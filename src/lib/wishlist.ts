@@ -4,7 +4,7 @@ import { useCallback, useMemo, useSyncExternalStore } from "react";
 import { toast } from "@/lib/toast";
 
 /**
- * Wishlist stored in localStorage – no login required.
+ * Cart stored in localStorage (kept under the old wishlist key so saved items carry over) – no login required.
  * Stores stable product IDs only, so prices/names always come from the
  * latest catalogue and removed products can be detected gracefully.
  */
@@ -69,7 +69,7 @@ function write(entries: WishlistEntry[]) {
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(entries));
   } catch {
-    toast("Your browser blocked saving the wishlist.");
+    toast("Your browser blocked saving the cart.");
   }
   emit();
 }
@@ -94,10 +94,10 @@ export function useWishlist() {
     (id: string, name?: string) => {
       if (getSnapshot().some((e) => e.id === id)) {
         remove(id);
-        toast(name ? `Removed “${name}” from wishlist` : "Removed from wishlist");
+        toast(name ? `Removed “${name}” from cart` : "Removed from cart");
       } else {
         add(id);
-        toast(name ? `Added “${name}” to wishlist` : "Added to wishlist", { href: "/wishlist", action: "View" });
+        toast(name ? `Added “${name}” to cart` : "Added to cart", { href: "/cart", action: "View cart" });
       }
     },
     [add, remove],

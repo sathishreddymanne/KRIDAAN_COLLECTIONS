@@ -40,7 +40,7 @@ export default function AboutPage() {
               stocking a boutique, you&apos;ll get the same care and attention from our family.
             </p>
             <p>
-              There is no online payment on this website. Save your favourites to the wishlist and message us on WhatsApp –
+              There is no online payment on this website. Add your favourites to the cart and message us on WhatsApp –
               we&apos;ll confirm availability, final prices and delivery personally.
             </p>
           </div>

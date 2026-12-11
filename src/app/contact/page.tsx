@@ -49,7 +49,7 @@ export default function ContactPage() {
         crumbs={[{ label: "Home", href: "/" }, { label: "Contact" }]}
         eyebrow="We're happy to help"
         title="Contact & WhatsApp"
-        description="The quickest way to reach us is WhatsApp. Send a product, your wishlist, or any question about our collections."
+        description="The quickest way to reach us is WhatsApp. Send a product, your cart, or any question about our collections."
       />
       <div className="container-page grid gap-8 py-10 md:py-16 lg:grid-cols-[1.1fr_1fr]">
         <section className="bg-weave rounded-3xl p-7 text-ivory md:p-10" aria-labelledby="wa-heading">

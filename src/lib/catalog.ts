@@ -250,6 +250,8 @@ export function toSummary(p: Product): ProductSummary {
     searchText: [
       p.name,
       categoryName,
+      // parent categories too, so "kids" finds everything under Kids
+      ...categoryPath(p.category).map((slug) => categoryMap.get(slug)?.name),
       p.id,
       p.details.fabric,
       p.details.occasion,

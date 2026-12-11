@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { AlertCircle, Heart, Trash2, X } from "lucide-react";
+import { AlertCircle, ShoppingCart, Trash2, X } from "lucide-react";
 import type { ProductSummary } from "@/types/catalog";
 import { useIsClient, useWishlist } from "@/lib/wishlist";
 import { formatPrice, cn } from "@/lib/format";
@@ -27,7 +27,7 @@ export function WishlistView({ products }: { products: ProductSummary[] }) {
 
   if (!isClient) {
     return (
-      <div className="grid gap-4" aria-busy="true" aria-label="Loading wishlist">
+      <div className="grid gap-4" aria-busy="true" aria-label="Loading cart">
         {[0, 1, 2].map((i) => (
           <div key={i} className="h-32 animate-pulse rounded-2xl bg-cream-100" />
         ))}
@@ -39,11 +39,11 @@ export function WishlistView({ products }: { products: ProductSummary[] }) {
     return (
       <div className="flex flex-col items-center rounded-3xl border border-dashed border-cream-300 bg-cream-50 px-6 py-16 text-center">
         <span className="grid size-16 place-items-center rounded-full bg-maroon-100 text-maroon-700">
-          <Heart className="size-7" strokeWidth={1.5} aria-hidden="true" />
+          <ShoppingCart className="size-7" strokeWidth={1.5} aria-hidden="true" />
         </span>
-        <h2 className="mt-5 text-3xl font-semibold text-maroon-800">Your wishlist is empty</h2>
+        <h2 className="mt-5 text-3xl font-semibold text-maroon-800">Your cart is empty</h2>
         <p className="mt-2 max-w-sm text-sm leading-relaxed text-muted">
-          Tap the heart on any product to save it here. Then send your whole list to us on WhatsApp in one tap.
+          Tap the cart or heart on any product to add it here. Then send your whole cart to us on WhatsApp in one tap.
         </p>
         <div className="mt-7 flex flex-wrap justify-center gap-3">
           <Link href="/collections/trending" className="inline-flex h-12 items-center rounded-full bg-maroon-800 px-6 text-sm font-medium text-ivory">
@@ -67,7 +67,7 @@ export function WishlistView({ products }: { products: ProductSummary[] }) {
       <div>
         <div className="mb-4 flex items-center justify-between">
           <p className="text-sm text-muted">
-            <strong className="font-semibold text-ink">{items.length}</strong> saved {items.length === 1 ? "item" : "items"}
+            <strong className="font-semibold text-ink">{items.length}</strong> {items.length === 1 ? "item" : "items"} in your cart
           </p>
           {confirmClear ? (
             <span className="flex items-center gap-2 text-sm">
@@ -77,7 +77,7 @@ export function WishlistView({ products }: { products: ProductSummary[] }) {
                 onClick={() => {
                   clear();
                   setConfirmClear(false);
-                  toast("Wishlist cleared");
+                  toast("Cart cleared");
                 }}
                 className="h-9 rounded-full bg-maroon-800 px-4 font-medium text-ivory"
               >
@@ -119,7 +119,7 @@ export function WishlistView({ products }: { products: ProductSummary[] }) {
                     toast(`Removed “${p.name}”`);
                   }}
                   className="absolute right-2 top-2 grid size-9 place-items-center rounded-full text-muted transition hover:bg-cream-100 hover:text-maroon-700"
-                  aria-label={`Remove ${p.name} from wishlist`}
+                  aria-label={`Remove ${p.name} from cart`}
                 >
                   <X className="size-4" aria-hidden="true" />
                 </button>
@@ -141,7 +141,7 @@ export function WishlistView({ products }: { products: ProductSummary[] }) {
         </ul>
       </div>
 
-      <aside className="rounded-3xl border border-cream-200 bg-cream-50 p-5 shadow-soft lg:sticky lg:top-28" aria-label="Wishlist summary">
+      <aside className="rounded-3xl border border-cream-200 bg-cream-50 p-5 shadow-soft lg:sticky lg:top-28" aria-label="Cart summary">
         <h2 className="text-2xl font-semibold text-maroon-800">Enquiry summary</h2>
         <dl className="mt-4 space-y-2 text-sm">
           <div className="flex justify-between">
@@ -171,10 +171,10 @@ export function WishlistView({ products }: { products: ProductSummary[] }) {
             <span className="sr-only"> (opens WhatsApp)</span>
           </a>
         ) : (
-          <p className="mt-5 rounded-2xl bg-cream-100 p-3 text-sm text-muted">None of your saved items are available right now. Add more favourites to send an enquiry.</p>
+          <p className="mt-5 rounded-2xl bg-cream-100 p-3 text-sm text-muted">None of the items in your cart are available right now. Add more products to send an enquiry.</p>
         )}
         <p className="mt-3 text-xs leading-relaxed text-muted">
-          Opens WhatsApp with your list, prices and product links ready – just press <strong>Send</strong>. Final price,
+          Opens WhatsApp with your cart, prices and product links ready – just press <strong>Send</strong>. Final price,
           availability and delivery are confirmed by our team. Wholesale rates available for bulk orders.
         </p>
         <Link href="/shop" className="mt-4 block text-center text-sm font-medium text-maroon-700 underline underline-offset-4">

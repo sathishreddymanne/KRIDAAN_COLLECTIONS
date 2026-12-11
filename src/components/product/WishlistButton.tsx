@@ -1,6 +1,6 @@
 "use client";
 
-import { Heart } from "lucide-react";
+import { Heart, ShoppingCart } from "lucide-react";
 import { useWishlist } from "@/lib/wishlist";
 import { cn } from "@/lib/format";
 
@@ -8,13 +8,17 @@ interface Props {
   productId: string;
   productName: string;
   variant?: "icon" | "full";
+  /** "heart" = the like symbol shown on the big product photo (it still adds to the cart) */
+  icon?: "cart" | "heart";
   className?: string;
 }
 
-export function WishlistButton({ productId, productName, variant = "icon", className }: Props) {
+/** Adds / removes a product from the cart (stored on this device). */
+export function WishlistButton({ productId, productName, variant = "icon", icon = "cart", className }: Props) {
   const { has, toggle } = useWishlist();
   const active = has(productId);
-  const label = active ? `Remove ${productName} from wishlist` : `Add ${productName} to wishlist`;
+  const label = active ? `Remove ${productName} from cart` : `Add ${productName} to cart`;
+  const Icon = icon === "heart" ? Heart : ShoppingCart;
 
   if (variant === "full") {
     return (
@@ -28,8 +32,8 @@ export function WishlistButton({ productId, productName, variant = "icon", class
           className,
         )}
       >
-        <Heart className={cn("size-5 transition", active && "fill-maroon-700 text-maroon-700")} aria-hidden="true" />
-        {active ? "In Wishlist" : "Add to Wishlist"}
+        <ShoppingCart className={cn("size-5 transition", active && "fill-maroon-700/20 text-maroon-700")} aria-hidden="true" />
+        {active ? "In Cart" : "Add to Cart"}
       </button>
     );
   }
@@ -44,13 +48,21 @@ export function WishlistButton({ productId, productName, variant = "icon", class
       }}
       aria-pressed={active}
       aria-label={label}
-      title={active ? "Remove from wishlist" : "Add to wishlist"}
+      title={active ? "Remove from cart" : "Add to cart"}
       className={cn(
         "ui-glass-btn grid size-10 place-items-center rounded-full bg-ivory/90 text-maroon-800 shadow-soft backdrop-blur transition hover:scale-105 active:scale-95",
+        active && icon === "cart" && "bg-maroon-800 text-ivory",
         className,
       )}
     >
-      <Heart className={cn("size-[19px] transition", active && "scale-110 fill-maroon-700 text-maroon-700")} strokeWidth={1.8} aria-hidden="true" />
+      <Icon
+        className={cn(
+          "size-[19px] transition",
+          active && (icon === "heart" ? "scale-110 fill-red-500 text-red-500" : "scale-110"),
+        )}
+        strokeWidth={1.8}
+        aria-hidden="true"
+      />
     </button>
   );
 }

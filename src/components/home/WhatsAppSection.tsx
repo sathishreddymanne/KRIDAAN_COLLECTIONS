@@ -1,11 +1,11 @@
-import { Heart, MessageSquareText, Truck } from "lucide-react";
+import { MessageSquareText, ShoppingCart, Truck } from "lucide-react";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { generalEnquiryMessage } from "@/lib/whatsapp";
 import Link from "next/link";
 
 const steps = [
-  { icon: Heart, title: "Save favourites", text: "Tap the heart on any product to add it to your wishlist." },
-  { icon: MessageSquareText, title: "Enquire on WhatsApp", text: "Send one product or your whole wishlist in a single tap." },
+  { icon: ShoppingCart, title: "Add to cart", text: "Tap the cart on any product to add it to your cart." },
+  { icon: MessageSquareText, title: "Enquire on WhatsApp", text: "Send one product or your whole cart in a single tap." },
   { icon: Truck, title: "We confirm personally", text: "Our team shares availability, final price and delivery details." },
 ];
 
@@ -26,8 +26,8 @@ export function WhatsAppSection({ eyebrow, title, text }: { eyebrow?: string; ti
             <WhatsAppButton message={generalEnquiryMessage()} size="lg">
               Chat with us
             </WhatsAppButton>
-            <Link href="/wishlist" className="inline-flex h-14 items-center rounded-full border border-ivory/40 px-7 font-medium transition hover:bg-ivory/10">
-              View my wishlist
+            <Link href="/cart" className="inline-flex h-14 items-center rounded-full border border-ivory/40 px-7 font-medium transition hover:bg-ivory/10">
+              View my cart
             </Link>
           </div>
         </div>

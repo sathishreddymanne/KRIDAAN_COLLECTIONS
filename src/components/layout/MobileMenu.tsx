@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useIsClient } from "@/lib/wishlist";
-import { ChevronRight, Heart, Info, Menu, MessageCircle, Search, Sparkles, X } from "lucide-react";
+import { ChevronRight, Info, ShoppingCart, Menu, MessageCircle, Search, Sparkles, X } from "lucide-react";
 import { Logo } from "./Logo";
 
 interface Props {
@@ -116,8 +116,8 @@ export function MobileMenu({ categories }: Props) {
 
             <ul className="space-y-1">
               <li>
-                <Link href="/wishlist" onClick={close} className="flex min-h-12 items-center gap-3 rounded-xl px-2 hover:bg-cream-100">
-                  <Heart className="size-5 text-maroon-700" aria-hidden="true" /> My Wishlist
+                <Link href="/cart" onClick={close} className="flex min-h-12 items-center gap-3 rounded-xl px-2 hover:bg-cream-100">
+                  <ShoppingCart className="size-5 text-maroon-700" aria-hidden="true" /> My Cart
                 </Link>
               </li>
               <li>

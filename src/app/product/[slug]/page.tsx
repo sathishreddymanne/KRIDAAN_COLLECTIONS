@@ -6,7 +6,7 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ProductGallery } from "@/components/product/ProductGallery";
 import { PriceTag } from "@/components/product/PriceTag";
-import { ProductActions, ProductStickyBar } from "@/components/product/ProductActions";
+import { ProductActions, ProductStickyBar, WhatsAppEnquiryButton } from "@/components/product/ProductActions";
 import { ProductRail } from "@/components/product/ProductRail";
 import { getAllProducts, getCategory, getProductBySlug, getRelatedProducts, summaries } from "@/lib/catalog";
 import { availabilityLabel, cn, discountPercent, formatPrice } from "@/lib/format";
@@ -88,7 +88,7 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
 
       <div className="sm:container-page grid gap-6 pb-10 sm:pt-5 md:gap-10 lg:grid-cols-[1.08fr_1fr] lg:gap-14 lg:pb-16">
         <div className="lg:sticky lg:top-24 lg:self-start">
-          <ProductGallery images={product.images} name={product.name} soldOut={soldOut} />
+          <ProductGallery images={product.images} name={product.name} soldOut={soldOut} productId={product.id} />
         </div>
 
         <div className="px-4 sm:px-0">
@@ -107,22 +107,28 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
 
           <div className="mt-5 border-y border-cream-200 py-5">
             <PriceTag price={product.price} originalPrice={product.originalPrice} size="lg" />
+            <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2.5">
+              <p
+                className={cn(
+                  "inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-medium",
+                  soldOut ? "bg-cream-200 text-muted" : product.availability === "limited" ? "bg-gold-200 text-maroon-800" : "bg-success/10 text-success",
+                )}
+              >
+                <span className={cn("size-2 rounded-full", soldOut ? "bg-muted" : product.availability === "limited" ? "bg-gold-600" : "bg-success")} aria-hidden="true" />
+                {availabilityLabel[product.availability]}
+              </p>
+              {/* WhatsApp sits right beside the stock label so it is visible without scrolling */}
+              <div id="product-whatsapp" className="flex-1">
+                <WhatsAppEnquiryButton product={ref} size="sm" className="w-full" />
+              </div>
+            </div>
             {off > 0 && product.originalPrice && (
-              <p className="mt-1 text-sm text-success">You save {formatPrice(product.originalPrice - product.price)}</p>
+              <p className="mt-3 text-sm text-success">You save {formatPrice(product.originalPrice - product.price)}</p>
             )}
-            <p className="mt-2 text-xs text-muted">Displayed price · Wholesale pricing available for bulk orders</p>
-            <p
-              className={cn(
-                "mt-4 inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-medium",
-                soldOut ? "bg-cream-200 text-muted" : product.availability === "limited" ? "bg-gold-200 text-maroon-800" : "bg-success/10 text-success",
-              )}
-            >
-              <span className={cn("size-2 rounded-full", soldOut ? "bg-muted" : product.availability === "limited" ? "bg-gold-600" : "bg-success")} aria-hidden="true" />
-              {availabilityLabel[product.availability]}
-            </p>
+            <p className="mt-1 text-xs text-muted">Displayed price · Wholesale pricing available for bulk orders</p>
           </div>
 
-          <div className="mt-6">
+          <div className="mt-5">
             <ProductActions product={ref} />
             {soldOut && (
               <p className="mt-3 text-sm text-muted">This piece is currently unavailable. Message us – we can check for a restock or suggest similar designs.</p>
@@ -199,7 +205,7 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
 
       {/* extra space so the sticky mobile bar never covers content */}
       <div className="h-16 md:hidden" aria-hidden="true" />
-      <ProductStickyBar product={ref} priceLabel={formatPrice(product.price)} />
+      <ProductStickyBar product={ref} priceLabel={formatPrice(product.price)} revealAfterId="product-whatsapp" />
     </>
   );
 }

@@ -21,14 +21,14 @@ const mainNav = [{ label: "Shop", href: "/shop", mega: true as const }, ...navig
 export function Header() {
   return (
     <header data-style={appearance.headerStyle} className="ui-header bg-velvet sticky top-0 z-40 border-b border-gold-500/40 shadow-[0_6px_24px_-12px_rgb(34_4_10/0.7)]">
-      <div className="container-page grid h-16 grid-cols-[5.5rem_1fr_5.5rem] items-center gap-2 md:h-[4.75rem] md:grid-cols-[auto_1fr_auto] lg:gap-6">
+      <div className="container-page grid h-16 grid-cols-[auto_auto_1fr] items-center gap-1.5 md:h-[4.75rem] md:grid-cols-[auto_1fr_auto] lg:gap-6">
         <div className="lg:hidden">
           <MobileMenu categories={menuCategories} />
         </div>
 
         <Link
           href="/"
-          className="flex flex-col items-center justify-self-center rounded-md md:justify-self-start"
+          className="flex flex-col items-center justify-self-start rounded-md"
           aria-label="KRIDAAN Collections – home"
         >
           {/* Brand mark cut out of the supplied logo (lotus, arc, lady, "Kridaan") – see scripts/extract-logo-mark.py */}
@@ -95,13 +95,15 @@ export function Header() {
           )}
         </nav>
 
-        <div className="flex items-center justify-end gap-0.5 md:col-start-3 md:gap-2">
+        <div className="flex min-w-0 items-center justify-end gap-1 md:col-start-3 md:gap-2">
+          {/* Phones: a bright rounded search box right next to the logo */}
+          <HeaderSearch id="search-mobile" tone="header" placeholder="Search…" className="min-w-0 flex-1 md:hidden" />
           <HeaderSearch className="hidden w-56 md:block lg:hidden xl:block xl:w-60" />
           <Link
             href="/search"
             aria-label="Search products"
             title="Search products"
-            className="flex min-w-11 flex-col items-center justify-center gap-0.5 rounded-xl px-1.5 py-1 text-gold-300 transition hover:bg-white/10 max-md:size-11 md:hidden lg:flex xl:hidden"
+            className="flex min-w-11 flex-col items-center justify-center gap-0.5 rounded-xl px-1.5 py-1 text-gold-300 transition hover:bg-white/10 hidden lg:flex xl:hidden"
           >
             <Search className="size-[21px]" strokeWidth={1.7} aria-hidden="true" />
             <span className="hidden text-[0.66rem] font-medium leading-none text-ivory/90 md:block">Search</span>

@@ -8,7 +8,8 @@ import { cn } from "@/lib/format";
 
 function Fab({ pathname }: { pathname: string | null }) {
   // On phones the product page already has a sticky "Enquire" bar at the bottom.
-  const onProduct = pathname?.startsWith("/product/") ?? false;
+  // product page and cart already have their own WhatsApp buttons on phones
+  const onProduct = (pathname?.startsWith("/product/") || pathname?.startsWith("/cart")) ?? false;
   return (
     <a
       href={whatsappUrl(generalEnquiryMessage())}

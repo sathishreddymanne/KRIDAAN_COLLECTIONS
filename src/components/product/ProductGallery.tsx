@@ -4,16 +4,19 @@ import { useRef, useState } from "react";
 import { Expand } from "lucide-react";
 import { ProductImage } from "./ProductImage";
 import { ImageZoomViewer } from "./ImageZoomViewer";
+import { WishlistButton } from "./WishlistButton";
 import { cn } from "@/lib/format";
 
 interface Props {
   images: string[];
   name: string;
   soldOut?: boolean;
+  /** shows the heart (adds to cart) on the photo */
+  productId?: string;
 }
 
 /** Swipeable gallery (scroll-snap) with thumbnails – no carousel library needed. */
-export function ProductGallery({ images, name, soldOut }: Props) {
+export function ProductGallery({ images, name, soldOut, productId }: Props) {
   const [active, setActive] = useState(0);
   const [viewer, setViewer] = useState<number | null>(null);
   const trackRef = useRef<HTMLDivElement>(null);
@@ -70,11 +73,17 @@ export function ProductGallery({ images, name, soldOut }: Props) {
         <button
           type="button"
           onClick={() => setViewer(active)}
-          className="absolute right-3 top-3 grid h-10 w-10 place-items-center rounded-full bg-ivory/90 text-maroon-800 shadow-md backdrop-blur transition hover:bg-ivory"
+          className={cn(
+            "absolute right-3 grid h-10 w-10 place-items-center rounded-full bg-ivory/90 text-maroon-800 shadow-md backdrop-blur transition hover:bg-ivory",
+            productId ? "top-16" : "top-3",
+          )}
           aria-label="Open photo full screen to zoom"
         >
           <Expand className="h-[18px] w-[18px]" />
         </button>
+        {productId && (
+          <WishlistButton productId={productId} productName={name} icon="heart" className="absolute right-3 top-3 z-10 size-11" />
+        )}
         {images.length > 1 && (
           <div className="pointer-events-none absolute inset-x-0 bottom-3 flex justify-center gap-1.5 lg:hidden">
             {images.map((_, i) => (
