@@ -238,7 +238,7 @@ function CatalogView({ products, categories, showSearch = true, autoFocusSearch,
         </div>
       )}
 
-      <div className="ui-toolbar sticky top-16 z-30 -mx-4 mb-4 border-y border-cream-200 bg-ivory/95 px-4 py-2.5 backdrop-blur sm:-mx-6 sm:px-6 md:top-[4.75rem] md:mx-0 md:rounded-2xl md:border md:px-4">
+      <div data-autohide className="ui-toolbar sticky top-16 z-30 -mx-4 mb-4 border-y border-cream-200 bg-ivory/95 px-4 py-2.5 backdrop-blur sm:-mx-6 sm:px-6 md:top-[4.75rem] md:mx-0 md:rounded-2xl md:border md:px-4">
         <div className="flex flex-wrap items-center gap-2">
           <p className="mr-auto flex items-center gap-2 text-sm text-muted" aria-live="polite">
             <SlidersHorizontal className="size-4 text-gold-600" aria-hidden="true" />

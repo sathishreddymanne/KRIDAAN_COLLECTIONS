@@ -8,6 +8,7 @@ import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { BottomNav } from "@/components/layout/BottomNav";
+import { ScrollDirection } from "@/components/layout/ScrollDirection";
 import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
 import { Toaster } from "@/components/ui/Toaster";
 
@@ -91,6 +92,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </main>
         <Footer />
         <BottomNav />
+        <ScrollDirection />
         <FloatingWhatsApp />
         <Toaster />
       </body>

@@ -257,3 +257,24 @@ dialog.filter-sheet[open] { animation: sheet-up 0.28s cubic-bezier(0.2, 0.8, 0.2
   background-image: none;
   background-color: var(--color-maroon-800);
 }
+
+/* ---------- Scroll down = more room for products ----------
+   The header and pinned filter / section bars slide away while scrolling down
+   and come back on the first scroll up (see ScrollDirection.tsx). */
+.ui-header,
+[data-autohide] {
+  transition: transform 0.28s ease;
+}
+html[data-scroll="down"] .ui-header {
+  transform: translateY(-100%);
+}
+/* a pinned bar sits under the header: move it up by its own height + the header's */
+html[data-scroll="down"] [data-autohide][data-stuck] {
+  transform: translateY(calc(-100% - 5rem));
+}
+@media (prefers-reduced-motion: reduce) {
+  .ui-header,
+  [data-autohide] {
+    transition: none;
+  }
+}

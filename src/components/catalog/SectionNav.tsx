@@ -48,7 +48,7 @@ export function SectionNav({ sections }: { sections: { slug: string; name: strin
   }, [active]);
 
   return (
-    <nav aria-label="Sections" className="ui-toolbar sticky top-16 z-30 border-y border-cream-200 bg-ivory/95 backdrop-blur md:top-[4.75rem]">
+    <nav aria-label="Sections" data-autohide className="ui-toolbar sticky top-16 z-30 border-y border-cream-200 bg-ivory/95 backdrop-blur md:top-[4.75rem]">
       <div ref={barRef} className="no-scrollbar container-page flex gap-2 overflow-x-auto py-2.5">
         {sections.map((s) => (
           <a
