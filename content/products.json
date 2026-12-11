@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-11T10:26:10.159Z",
+  "updatedAt": "2026-12-11T10:27:02.857Z",
   "products": [
     {
       "id": "KC-SAR-001",
@@ -592,7 +592,7 @@
       "slug": "venkatagiri-handloom-saree-cream-and-gold",
       "name": "Venkatagiri Handloom Saree – Cream & Gold",
       "category": "handloom-sarees",
-      "price": 299,
+      "price": 2299,
       "originalPrice": 4699,
       "description": "Fine Venkatagiri cotton in soft cream with gold buttas and a gleaming temple border. Understated, airy and elegant.",
       "images": [
@@ -623,7 +623,7 @@
       "slug": "designer-georgette-saree-wine-sequin-work",
       "name": "Designer Georgette Saree – Wine Sequin Work",
       "category": "designer-sarees",
-      "price": 399,
+      "price": 3099,
       "originalPrice": 5899,
       "description": "Flowing georgette in deep wine, scattered with hand-finished sequins that catch the light beautifully. Ready for sangeet and evening parties.",
       "images": [
@@ -654,7 +654,7 @@
       "slug": "organza-designer-saree-blush-pink-floral",
       "name": "Organza Designer Saree – Blush Pink Floral",
       "category": "designer-sarees",
-      "price": 299,
+      "price": 2299,
       "originalPrice": 5999,
       "description": "Sheer organza in blush pink printed with soft painterly florals and a delicate vine border – modern, romantic and lightweight.",
       "images": [
@@ -685,7 +685,7 @@
       "slug": "chiffon-designer-saree-midnight-navy-shimmer",
       "name": "Chiffon Designer Saree – Midnight Navy Shimmer",
       "category": "designer-sarees",
-      "price": 299,
+      "price": 2299,
       "originalPrice": null,
       "description": "Midnight navy chiffon with an all-over silver shimmer and a beaded border. Effortlessly glamorous for cocktail evenings.",
       "images": [
@@ -716,7 +716,7 @@
       "slug": "ready-to-wear-pre-draped-saree-sage-green",
       "name": "Ready-to-Wear Pre-Draped Saree – Sage Green",
       "category": "designer-sarees",
-      "price": 399,
+      "price": 3099,
       "originalPrice": 4599,
       "description": "A pre-pleated, ready-to-wear saree in sage green with fine stripes and a gold zigzag border. Drapes in under a minute.",
       "images": [
@@ -747,7 +747,7 @@
       "slug": "party-wear-net-saree-champagne-gold",
       "name": "Party Wear Net Saree – Champagne Gold",
       "category": "designer-sarees",
-      "price": 399,
+      "price": 3099,
       "originalPrice": 5499,
       "description": "Champagne net saree with gold sequin sprays and a paisley-embroidered border – a radiant pick for receptions.",
       "images": [
@@ -778,7 +778,7 @@
       "slug": "paithani-silk-saree-purple-with-peacock-green-pallu",
       "name": "Paithani Silk Saree – Purple with Peacock Green Pallu",
       "category": "traditional-sarees",
-      "price": 999,
+      "price": 7199,
       "originalPrice": 11999,
       "description": "A Maharashtrian Paithani in royal purple with gold buttas, a temple border and a contrast peacock-green pallu woven with zari.",
       "images": [
@@ -809,7 +809,7 @@
       "slug": "kerala-kasavu-saree-ivory-and-gold",
       "name": "Kerala Kasavu Saree – Ivory & Gold",
       "category": "traditional-sarees",
-      "price": 199,
+      "price": 1599,
       "originalPrice": 2999,
       "description": "The iconic Kerala kasavu in natural ivory cotton with a shimmering gold border – serene, classic and perfect for Onam and temple visits.",
       "images": [
