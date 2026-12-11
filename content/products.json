@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-11T10:23:03.974Z",
+  "updatedAt": "2026-12-11T10:25:52.201Z",
   "products": [
     {
       "id": "KC-SAR-001",
@@ -611,7 +611,9 @@
         "occasion": "Festive, pooja",
         "care": "Gentle hand wash in cold water. Dry in shade."
       },
-      "tags": [],
+      "tags": [
+        "wholesale"
+      ],
       "isDemo": true,
       "createdAt": "2026-08-10",
       "updatedAt": "2026-12-11"
@@ -640,7 +642,9 @@
         "occasion": "Party, sangeet",
         "care": "Dry clean only."
       },
-      "tags": [],
+      "tags": [
+        "wholesale"
+      ],
       "isDemo": true,
       "createdAt": "2026-11-08",
       "updatedAt": "2026-12-11"
@@ -669,7 +673,9 @@
         "occasion": "Engagement, day functions",
         "care": "Dry clean only."
       },
-      "tags": [],
+      "tags": [
+        "wholesale"
+      ],
       "isDemo": true,
       "createdAt": "2026-11-27",
       "updatedAt": "2026-12-11"
@@ -698,7 +704,9 @@
         "occasion": "Cocktail, party",
         "care": "Dry clean only."
       },
-      "tags": [],
+      "tags": [
+        "wholesale"
+      ],
       "isDemo": true,
       "createdAt": "2026-12-04",
       "updatedAt": "2026-12-11"
@@ -727,7 +735,9 @@
         "occasion": "Party, office events",
         "care": "Dry clean only."
       },
-      "tags": [],
+      "tags": [
+        "wholesale"
+      ],
       "isDemo": true,
       "createdAt": "2026-10-05",
       "updatedAt": "2026-12-11"
@@ -756,7 +766,9 @@
         "occasion": "Reception, party",
         "care": "Dry clean only."
       },
-      "tags": [],
+      "tags": [
+        "wholesale"
+      ],
       "isDemo": true,
       "createdAt": "2026-11-12",
       "updatedAt": "2026-12-11"
@@ -785,7 +797,9 @@
         "occasion": "Wedding, festive",
         "care": "Dry clean only. Store folded in a muslin cloth."
       },
-      "tags": [],
+      "tags": [
+        "wholesale"
+      ],
       "isDemo": true,
       "createdAt": "2026-09-25",
       "updatedAt": "2026-12-11"
@@ -814,7 +828,9 @@
         "occasion": "Onam, pooja, temple",
         "care": "Gentle hand wash in cold water. Dry in shade."
       },
-      "tags": [],
+      "tags": [
+        "wholesale"
+      ],
       "isDemo": true,
       "createdAt": "2026-08-15",
       "updatedAt": "2026-12-11"
