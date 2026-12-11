@@ -15,6 +15,8 @@ export interface CatalogParams {
   fabric: string[];
   color: string[];
   occasion: string[];
+  /** product opened from a search suggestion – shown first and highlighted */
+  pick: string;
 }
 
 export const SORTS: { key: SortKey; label: string }[] = [
@@ -175,7 +177,17 @@ export function filterProducts(products: ProductSummary[], params: CatalogParams
   // keep the incoming (merchandised) order as the tie-breaker
   const order = new Map(products.map((p, i) => [p.id, i]));
   const tie = (a: ProductSummary, b: ProductSummary) => order.get(a.id)! - order.get(b.id)!;
-  switch (params.sort) {
+  const sorted = sortList(list, params.sort, rel, tie);
+  if (params.pick) {
+    const i = sorted.findIndex((p) => p.id === params.pick);
+    if (i > 0) sorted.unshift(...sorted.splice(i, 1));
+  }
+  return sorted;
+}
+
+type Cmp = (a: ProductSummary, b: ProductSummary) => number;
+function sortList(list: ProductSummary[], sort: SortKey, rel: Cmp, tie: Cmp): ProductSummary[] {
+  switch (sort) {
     case "newest":
       return list.sort((a, b) => b.createdAt.localeCompare(a.createdAt) || tie(a, b));
     case "price-asc":

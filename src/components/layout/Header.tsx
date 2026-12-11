@@ -24,6 +24,7 @@ const suggestProducts = summaries(sortFeatured(getAllProducts())).map((p) => ({
   name: p.name,
   image: p.image,
   price: p.price,
+  category: p.category,
   categoryName: p.categoryName,
   searchText: p.searchText,
 }));

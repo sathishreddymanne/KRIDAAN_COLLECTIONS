@@ -47,12 +47,12 @@ export default async function CategoryPage({ params }: PageProps<"/category/[slu
           parent ? { label: parent.name, href: `/category/${parent.slug}` } : { label: "Shop", href: "/shop" },
           { label: category.name },
         ]}
-        eyebrow={category.tagline}
         title={category.name}
         description={category.description}
+        compact
       >
         {siblings.length > 0 && (
-        <nav aria-label="Related categories" className="-mx-4 mt-5 sm:-mx-6 md:mx-0">
+        <nav aria-label="Related categories" className="-mx-4 mt-2.5 sm:-mx-6 md:mx-0 md:mt-4">
           <ul className="no-scrollbar flex gap-2 overflow-x-auto px-4 sm:px-6 md:px-0">
             {siblings.map((c) => (
               <li key={c.slug}>
@@ -61,7 +61,7 @@ export default async function CategoryPage({ params }: PageProps<"/category/[slu
                   aria-current={c.slug === category.slug ? "page" : undefined}
                   className={cn(
                     "inline-flex h-9 items-center whitespace-nowrap rounded-full border px-4 text-sm transition",
-                    c.slug === category.slug ? "bg-gold-foil border-gold-300 font-medium text-maroon-950" : "border-gold-300/40 bg-white/5 text-ivory hover:border-gold-300",
+                    c.slug === category.slug ? "border-maroon-800 bg-maroon-800 font-medium text-ivory" : "border-cream-300 bg-white text-maroon-800 hover:border-maroon-700/50",
                   )}
                 >
                   {c.name}
@@ -72,7 +72,7 @@ export default async function CategoryPage({ params }: PageProps<"/category/[slu
         </nav>
         )}
       </PageHeader>
-      <div className="container-page py-6 md:py-10">
+      <div className="container-page pb-6 pt-3 md:py-8">
         {promos.length > 0 && (
           <div className="mb-6">
             <PromoBanners items={promos} compact />

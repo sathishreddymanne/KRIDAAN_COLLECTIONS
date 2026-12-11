@@ -40,10 +40,11 @@ export default async function OfferPage({ params }: PageProps<"/offers/[id]">) {
         eyebrow={promo.discount ? `${promo.discount}% OFF` : "Special offer"}
         title={promo.title}
         description={promo.subtitle || undefined}
+        compact
       />
       {/* when the dates are over, the products are replaced by a short note */}
       <ScheduleGate start={promo.start} end={promo.end} hideWhenExpired={promo.hideWhenExpired}>
-        <div className="container-page py-6 md:py-10">
+        <div className="container-page pb-6 pt-3 md:py-8">
           <CatalogBrowser
             products={products}
             basePath={`/offers/${promo.id}`}

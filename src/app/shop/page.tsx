@@ -15,11 +15,11 @@ export default function ShopPage() {
     <>
       <PageHeader
         crumbs={[{ label: "Home", href: "/" }, { label: "Shop" }]}
-        eyebrow="The full collection"
         title="Shop All"
         description="Sarees, handlooms, dress materials and ethnic wear for women and kids – filter by category, price and availability."
+        compact
       />
-      <div className="container-page py-6 md:py-10">
+      <div className="container-page pb-6 pt-3 md:py-8">
         <CatalogBrowser
           products={products}
           basePath="/shop"

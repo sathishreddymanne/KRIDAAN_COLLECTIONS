@@ -30,6 +30,7 @@ export interface SuggestProduct {
   name: string;
   image: string;
   price: number;
+  category: string;
   categoryName: string;
   searchText: string;
 }
@@ -370,7 +371,7 @@ export function MobileSearch({
                     <li key={p.id}>
                       <button
                         type="button"
-                        onClick={() => go(`/product/${p.slug}`, q)}
+                        onClick={() => go(`/category/${p.category}?pick=${encodeURIComponent(p.id)}`, q)}
                         className="flex w-full items-center gap-3 border-b border-cream-200/70 px-4 py-2 text-left"
                       >
                         <span className="relative size-12 shrink-0 overflow-hidden rounded-lg bg-cream-100">

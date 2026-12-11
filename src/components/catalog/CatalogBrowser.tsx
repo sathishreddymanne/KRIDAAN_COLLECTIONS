@@ -24,7 +24,7 @@ interface Props {
   emptyTitle?: string;
 }
 
-const DEFAULTS: CatalogParams = { q: "", category: "", sort: "featured", min: null, max: null, off: null, stock: false, fabric: [], color: [], occasion: [] };
+const DEFAULTS: CatalogParams = { q: "", category: "", sort: "featured", min: null, max: null, off: null, stock: false, fabric: [], color: [], occasion: [], pick: "" };
 const PAGE_SIZE = 24;
 
 function parse(sp: URLSearchParams | null): CatalogParams {
@@ -50,6 +50,7 @@ function parse(sp: URLSearchParams | null): CatalogParams {
     fabric: list("fabric", FABRICS),
     color: list("color", COLORS),
     occasion: list("occasion", OCCASIONS),
+    pick: (sp.get("pick") ?? "").slice(0, 40),
   };
 }
 
@@ -57,6 +58,7 @@ function serialize(p: CatalogParams): string {
   const sp = new URLSearchParams();
   if (p.q.trim()) sp.set("q", p.q.trim());
   if (p.category) sp.set("category", p.category);
+  if (p.pick) sp.set("pick", p.pick);
   if (p.sort !== "featured") sp.set("sort", p.sort);
   if (p.min != null) sp.set("min", String(p.min));
   if (p.max != null) sp.set("max", String(p.max));
@@ -294,7 +296,7 @@ function CatalogView({ products, categories, showSearch = true, autoFocusSearch,
 
       {visible.length > 0 ? (
         <div className={cn("transition-opacity", pending && "opacity-60")}>
-          <ProductGrid products={visible} priorityCount={4} />
+          <ProductGrid products={visible} priorityCount={4} highlightId={params.pick} />
           {results.length > limit && (
             <div className="mt-10 flex flex-col items-center gap-2">
               <p className="text-xs text-muted">

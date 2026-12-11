@@ -31,11 +31,11 @@ export default async function CollectionPage({ params }: PageProps<"/collections
     <>
       <PageHeader
         crumbs={[{ label: "Home", href: "/" }, { label: "Collections", href: "/shop" }, { label: collection.name }]}
-        eyebrow={collection.tagline}
         title={collection.name}
         description={collection.description}
+        compact
       />
-      <div className="container-page py-6 md:py-10">
+      <div className="container-page pb-6 pt-3 md:py-8">
         <CatalogBrowser
           products={products}
           basePath={`/collections/${collection.slug}`}
