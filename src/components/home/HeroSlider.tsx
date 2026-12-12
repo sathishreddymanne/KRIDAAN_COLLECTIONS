@@ -16,8 +16,6 @@ export interface HeroSlideView {
   photo?: boolean;
   start?: string | null;
   end?: string | null;
-  desktopSrcSet: string;
-  mobileSrcSet: string;
   img: React.ImgHTMLAttributes<HTMLImageElement>;
 }
 
@@ -73,15 +71,12 @@ export function HeroSlider({ slides: allSlides }: { slides: HeroSlideView[] }) {
         {slides.map((s, i) => (
           <div
             key={s.title}
-            className="relative aspect-[3/2] w-full shrink-0 snap-center overflow-hidden bg-maroon-900 sm:aspect-[2/1] md:aspect-[5/2] lg:aspect-[4/1] lg:max-h-[24rem]"
+            className="relative aspect-[16/10] w-full shrink-0 snap-center overflow-hidden bg-maroon-900 sm:aspect-[2/1] md:aspect-[5/2] lg:aspect-[4/1] lg:max-h-[24rem]"
             aria-roledescription="slide"
             aria-label={`${i + 1} of ${slides.length}`}
           >
-            <picture>
-              <source media="(min-width: 768px)" srcSet={s.desktopSrcSet} />
-              <source media="(max-width: 767px)" srcSet={s.mobileSrcSet} />
-              <img {...s.img} alt="" className={cn("absolute inset-0 size-full object-cover", s.photo && "object-top")} />
-            </picture>
+            {/* eslint-disable-next-line @next/next/no-img-element -- already optimised srcset from getImageProps */}
+            <img {...s.img} alt="" className={cn("absolute inset-0 size-full object-cover", s.photo && "object-top")} />
             <div
               className={cn(
                 "absolute inset-0 md:bg-gradient-to-r md:from-maroon-950/90 md:via-maroon-950/55 md:to-transparent",
@@ -93,16 +88,16 @@ export function HeroSlider({ slides: allSlides }: { slides: HeroSlideView[] }) {
             <div className="container-page absolute inset-0 flex items-end pb-9 md:items-center md:pb-0">
               <div className={cn("max-w-xl text-ivory", i === active && "animate-fade-up")}>
                 <Lotus className="mb-2 hidden h-8 w-auto lg:block" />
-                <p className={cn(s.photo && "max-md:hidden")}>
+                <p>
                 <span className="ornament text-[0.76rem] font-semibold uppercase tracking-[0.26em] text-cream-100 before:hidden">{s.eyebrow}</span>
                 </p>
                 {i === 0 ? (
-                  <h1 className={cn("text-gold-foil mt-1.5 pb-0.5 text-[1.75rem] font-semibold leading-[1.05] sm:text-4xl md:mt-2 lg:text-[3.1rem]", s.photo && "max-md:sr-only")}>{s.title}</h1>
+                  <h1 className={cn("text-gold-foil mt-1.5 pb-0.5 text-[1.75rem] font-semibold leading-[1.05] sm:text-4xl md:mt-2 lg:text-[3.1rem]")}>{s.title}</h1>
                 ) : (
-                  <h2 className={cn("text-gold-foil mt-1.5 pb-0.5 text-[1.75rem] font-semibold leading-[1.05] sm:text-4xl md:mt-2 lg:text-[3.1rem]", s.photo && "max-md:sr-only")}>{s.title}</h2>
+                  <h2 className={cn("text-gold-foil mt-1.5 pb-0.5 text-[1.75rem] font-semibold leading-[1.05] sm:text-4xl md:mt-2 lg:text-[3.1rem]")}>{s.title}</h2>
                 )}
-                <p className="mt-2 hidden max-w-md text-[0.95rem] leading-relaxed text-ivory/90 md:line-clamp-2 lg:text-base">{s.text}</p>
-                <div className={cn("mt-3 flex flex-wrap gap-2.5 md:mt-5 md:gap-3", s.photo && "max-md:mt-0")}>
+                <p className="mt-1.5 line-clamp-2 max-w-md text-[0.8rem] leading-snug text-ivory/90 md:mt-2 md:text-[0.95rem] md:leading-relaxed lg:text-base">{s.text}</p>
+                <div className="mt-3 flex flex-wrap gap-2.5 md:mt-5 md:gap-3">
                   <Link
                     href={s.cta.href}
                     className="bg-gold-foil inline-flex h-10 items-center rounded-full px-5 text-sm font-semibold md:h-12 md:px-6 md:text-[0.95rem] text-maroon-950 transition hover:brightness-105 active:scale-[0.98]"

@@ -44,6 +44,7 @@
       "additionalProperties": false
     },
     "businessHours": { "type": "string", "description": "Free text, e.g. Mon–Sat 10 AM – 8 PM, Sunday closed" },
+    "floatingButton": { "enum": ["call", "whatsapp", "both", "none"], "description": "Round button in the bottom corner of every page" },
     "social": {
       "type": "object",
       "properties": {

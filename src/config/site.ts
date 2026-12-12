@@ -51,5 +51,17 @@ export const siteConfig = {
   addressParts: site.address,
   mapUrl: site.address.mapUrl,
   businessHours: site.businessHours,
+  /** round button in the bottom corner (chosen in the admin under Contact & social) */
+  floatingButton: (["call", "whatsapp", "both", "none"].includes((site as { floatingButton?: string }).floatingButton ?? "")
+    ? (site as { floatingButton?: string }).floatingButton
+    : "call") as "call" | "whatsapp" | "both" | "none",
+  /** number for "Call" buttons: the phone number, or the WhatsApp number when no phone is filled in */
+  callHref: (() => {
+    const n = site.contact.phone.replace(/\D/g, "");
+    if (n.length === 10) return `tel:+91${n}`; // mobile number without country code
+    if (n.startsWith("0") && n.length >= 10) return `tel:${n}`; // landline with STD code, e.g. 040…
+    if (n.length > 10) return `tel:+${n}`; // already has the country code
+    return WHATSAPP_NUMBER ? `tel:+${WHATSAPP_NUMBER}` : "";
+  })(),
   social: site.social,
 } as const;

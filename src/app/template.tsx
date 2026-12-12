@@ -1,14 +1,7 @@
-import { ViewTransition } from "react";
-
 /**
- * Re-mounts on every route change, so each page gets a soft fade/rise when you
- * navigate (Home → Shop → Product …). Filter/sort changes on the same page don't
- * re-mount it, so they don't animate. Browsers without View Transitions just swap instantly.
+ * Re-mounts on every route change. A light CSS fade-in only – the new page is shown
+ * immediately (no View Transition snapshot, which made every page switch wait 1–2 s).
  */
 export default function Template({ children }: { children: React.ReactNode }) {
-  return (
-    <ViewTransition enter="page-enter" exit="page-exit" default="none">
-      <div>{children}</div>
-    </ViewTransition>
-  );
+  return <div className="animate-page-in">{children}</div>;
 }

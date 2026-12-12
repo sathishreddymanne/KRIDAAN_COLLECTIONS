@@ -7,8 +7,7 @@ export function AffordableBanner({ eyebrow, title, text }: { eyebrow?: string; t
   return (
     <div className="relative overflow-hidden rounded-3xl bg-cream-100 shadow-soft md:grid md:grid-cols-2 md:items-center">
       <div className="relative aspect-[9/7] md:order-2 md:aspect-auto md:h-full md:min-h-[22rem]">
-        <Image src="/images/banners/affordable-stack-mobile.webp" alt="" fill sizes="100vw" className="object-cover md:hidden" />
-        <Image src="/images/banners/affordable-stack.webp" alt="" fill sizes="50vw" className="hidden object-cover object-right md:block" />
+        <Image src="/images/banners/affordable-stack.webp" alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover object-right" />
       </div>
       <div className="relative p-6 md:p-12">
         <p className="text-[0.7rem] font-medium uppercase tracking-[0.3em] text-gold-600">{eyebrow || "Affordable Collections"}</p>
