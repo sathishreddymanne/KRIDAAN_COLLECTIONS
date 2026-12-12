@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-12T16:50:42.637Z",
+  "updatedAt": "2026-12-12T16:50:57.197Z",
   "products": [
     {
       "id": "KC-DRE-002",
@@ -14,10 +14,10 @@
       "images": [
         "/images/products/kc-dre-002/mxknig5o-1.webp"
       ],
-      "availability": "in_stock",
+      "availability": "limited",
       "isNewArrival": true,
-      "isTrending": false,
-      "isBestSeller": false,
+      "isTrending": true,
+      "isBestSeller": true,
       "isFeatured": false,
       "details": {},
       "tags": [],
