@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-12T07:28:10.746Z",
+  "updatedAt": "2026-12-12T16:23:01.687Z",
   "products": [
     {
       "id": "KC-SAR-002",
@@ -83,7 +83,7 @@
       "images": [
         "/images/products/kc-drm-006/mxhd1wb9-1.webp"
       ],
-      "availability": "in_stock",
+      "availability": "limited",
       "isNewArrival": true,
       "isTrending": false,
       "isBestSeller": true,
@@ -92,7 +92,7 @@
       "tags": [],
       "isDemo": false,
       "createdAt": "2026-12-10",
-      "updatedAt": "2026-12-11"
+      "updatedAt": "2026-12-12"
     },
     {
       "id": "KC-KID-006",
@@ -956,7 +956,7 @@
         "/images/products/kc-drm-001/1.webp",
         "/images/products/kc-drm-001/2.webp"
       ],
-      "availability": "in_stock",
+      "availability": "limited",
       "isNewArrival": false,
       "isTrending": false,
       "isBestSeller": true,
@@ -970,7 +970,7 @@
       "tags": [],
       "isDemo": true,
       "createdAt": "2026-09-08",
-      "updatedAt": "2026-12-11"
+      "updatedAt": "2026-12-12"
     },
     {
       "id": "KC-DRM-002",
@@ -984,7 +984,7 @@
         "/images/products/kc-drm-002/1.webp",
         "/images/products/kc-drm-002/2.webp"
       ],
-      "availability": "in_stock",
+      "availability": "limited",
       "isNewArrival": true,
       "isTrending": true,
       "isBestSeller": false,
@@ -998,7 +998,7 @@
       "tags": [],
       "isDemo": true,
       "createdAt": "2026-11-26",
-      "updatedAt": "2026-12-11"
+      "updatedAt": "2026-12-12"
     },
     {
       "id": "KC-DRM-003",
@@ -1012,7 +1012,7 @@
         "/images/products/kc-drm-003/1.webp",
         "/images/products/kc-drm-003/2.webp"
       ],
-      "availability": "in_stock",
+      "availability": "limited",
       "isNewArrival": false,
       "isTrending": false,
       "isBestSeller": false,
@@ -1026,7 +1026,7 @@
       "tags": [],
       "isDemo": true,
       "createdAt": "2026-10-09",
-      "updatedAt": "2026-12-11"
+      "updatedAt": "2026-12-12"
     },
     {
       "id": "KC-DRM-004",
@@ -1040,7 +1040,7 @@
         "/images/products/kc-drm-004/1.webp",
         "/images/products/kc-drm-004/2.webp"
       ],
-      "availability": "in_stock",
+      "availability": "limited",
       "isNewArrival": true,
       "isTrending": false,
       "isBestSeller": false,
@@ -1054,7 +1054,7 @@
       "tags": [],
       "isDemo": true,
       "createdAt": "2026-12-02",
-      "updatedAt": "2026-12-11"
+      "updatedAt": "2026-12-12"
     },
     {
       "id": "KC-DRM-005",
@@ -1082,7 +1082,7 @@
       "tags": [],
       "isDemo": true,
       "createdAt": "2026-10-28",
-      "updatedAt": "2026-12-11"
+      "updatedAt": "2026-12-12"
     },
     {
       "id": "KC-WMN-001",
