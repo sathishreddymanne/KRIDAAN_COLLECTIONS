@@ -9,22 +9,22 @@
     "logo": "/images/brand/kridaan-logo.webp"
   },
   "contact": {
-    "whatsappNumber": "918639595860",
-    "phone": "",
-    "email": ""
+    "whatsappNumber": "919962190407",
+    "phone": "919962190407",
+    "email": "sathishreddymanne@gmail.com"
   },
   "address": {
-    "line1": "",
-    "line2": "",
-    "area": "",
-    "city": "",
-    "state": "",
-    "pincode": "",
+    "line1": "Flat no: 101 , SVR Plaza,",
+    "line2": "HMT Hills,",
+    "area": "Kukatpally",
+    "city": "Hyderbad",
+    "state": "Telengana",
+    "pincode": "500085",
     "country": "India",
     "mapUrl": ""
   },
-  "businessHours": "",
-  "floatingButton": "call",
+  "businessHours": "9:00 AM to 9:00 PM",
+  "floatingButton": "both",
   "social": {
     "instagram": "",
     "facebook": "",
