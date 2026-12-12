@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-12T16:23:01.687Z",
+  "updatedAt": "2026-12-12T16:24:05.244Z",
   "products": [
     {
       "id": "KC-SAR-002",
@@ -77,7 +77,7 @@
       "slug": "crocs",
       "name": "Crocs",
       "category": "dress-materials",
-      "price": 199,
+      "price": 2699,
       "originalPrice": 2999,
       "description": "Nice for casual",
       "images": [
@@ -949,8 +949,8 @@
       "slug": "cotton-unstitched-suit-set-indigo-block-print",
       "name": "Cotton Unstitched Suit Set – Indigo Block Print",
       "category": "dress-materials",
-      "price": 99,
-      "originalPrice": 1999,
+      "price": 2599,
+      "originalPrice": null,
       "description": "Hand block-printed indigo cotton top fabric with a plain cotton bottom and a matching printed dupatta. Stitch it your way.",
       "images": [
         "/images/products/kc-drm-001/1.webp",
@@ -977,8 +977,8 @@
       "slug": "chanderi-silk-dress-material-peach-and-gold",
       "name": "Chanderi Silk Dress Material – Peach & Gold",
       "category": "dress-materials",
-      "price": 199,
-      "originalPrice": 2699,
+      "price": 2699,
+      "originalPrice": null,
       "description": "Lustrous Chanderi silk-cotton in soft peach with gold buttas, paired with an ivory bottom and a coral dupatta with zari border.",
       "images": [
         "/images/products/kc-drm-002/1.webp",
@@ -1005,7 +1005,7 @@
       "slug": "banarasi-jacquard-dress-material-royal-blue",
       "name": "Banarasi Jacquard Dress Material – Royal Blue",
       "category": "dress-materials",
-      "price": 299,
+      "price": 2799,
       "originalPrice": null,
       "description": "A royal blue Banarasi jacquard top fabric woven with gold florals, a mustard silk bottom and a coordinated dupatta.",
       "images": [
@@ -1033,8 +1033,8 @@
       "slug": "lawn-cotton-dress-material-lemon-floral",
       "name": "Lawn Cotton Dress Material – Lemon Floral",
       "category": "dress-materials",
-      "price": 99,
-      "originalPrice": 1199,
+      "price": 2599,
+      "originalPrice": null,
       "description": "Soft lawn cotton in sunny lemon with a fresh floral print, a plain ivory bottom and a light pink dupatta. Summer-ready comfort.",
       "images": [
         "/images/products/kc-drm-004/1.webp",
@@ -1061,7 +1061,7 @@
       "slug": "pashmina-blend-winter-suit-maroon-kani",
       "name": "Pashmina Blend Winter Suit – Maroon Kani",
       "category": "dress-materials",
-      "price": 399,
+      "price": 2899,
       "originalPrice": 3999,
       "description": "A warm pashmina-blend suit set in maroon with kani-style paisley weaving, a charcoal bottom and a matching woven shawl-dupatta.",
       "images": [
