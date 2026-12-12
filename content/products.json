@@ -1,8 +1,37 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-12T16:44:12.798Z",
+  "updatedAt": "2026-12-12T16:48:28.887Z",
   "products": [
+    {
+      "id": "KC-DRE-001",
+      "slug": "silk-dress",
+      "name": "silk dress",
+      "category": "dresses",
+      "price": 699,
+      "originalPrice": 999,
+      "description": "good for occasions",
+      "images": [
+        "/images/products/kc-dre-001/mxknfkyc-1.webp"
+      ],
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "silk",
+        "length": "2",
+        "care": "dry wash"
+      },
+      "tags": [],
+      "isDemo": false,
+      "createdAt": "2026-12-12",
+      "updatedAt": "2026-12-12",
+      "colors": [
+        "pink"
+      ]
+    },
     {
       "id": "KC-SAR-002",
       "slug": "nani-kridaan",
