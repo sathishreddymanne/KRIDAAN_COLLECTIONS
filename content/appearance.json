@@ -1,6 +1,8 @@
 {
   "version": 1,
-  "theme": "maroon-gold",
+  "theme": "emerald-gold",
   "headerStyle": "velvet",
+  "logoSubtitle": "Collections",
+  "logo": null,
   "footerNote": ""
 }
