@@ -1,30 +1,8 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-12T16:52:52.257Z",
+  "updatedAt": "2026-12-12T16:54:05.021Z",
   "products": [
-    {
-      "id": "KC-DRE-002",
-      "slug": "cotton-dress",
-      "name": "cotton dress",
-      "category": "dresses",
-      "price": 899,
-      "originalPrice": 1399,
-      "description": "",
-      "images": [
-        "/images/products/kc-dre-002/mxknig5o-1.webp"
-      ],
-      "availability": "out_of_stock",
-      "isNewArrival": true,
-      "isTrending": true,
-      "isBestSeller": true,
-      "isFeatured": false,
-      "details": {},
-      "tags": [],
-      "isDemo": false,
-      "createdAt": "2026-12-12",
-      "updatedAt": "2026-12-12"
-    },
     {
       "id": "KC-DRE-001",
       "slug": "silk-dress",
