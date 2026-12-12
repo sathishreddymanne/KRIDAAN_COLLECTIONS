@@ -13,8 +13,8 @@
         "label": "Explore Collections",
         "href": "/shop"
       },
-      "image": "/images/banners/hero-store-photo.webp",
-      "mobileImage": "/images/banners/hero-store-photo-mobile.webp",
+      "image": "/images/banners/hero-kridaan-collections-mxkolgqg.webp",
+      "mobileImage": "/images/banners/hero-kridaan-collections-mxkolgqg.webp",
       "secondaryCta": {
         "label": "Our Story",
         "href": "/about"
@@ -34,7 +34,7 @@
         "href": "/category/silk-sarees"
       },
       "image": "/images/banners/hero-tradition-woven-with-elegance-mxhizzvw.webp",
-      "mobileImage": "/images/banners/hero-tradition-woven-with-elegance-mobile-mxhj0v7k.webp",
+      "mobileImage": "/images/banners/hero-tradition-woven-with-elegance-mxhizzvw.webp",
       "secondaryCta": {
         "label": "View All Sarees",
         "href": "/collections/sarees"
@@ -53,7 +53,7 @@
         "href": "/collections/new-arrivals"
       },
       "image": "/images/banners/hero-new-arrivals.webp",
-      "mobileImage": "/images/banners/hero-new-arrivals-mobile.webp",
+      "mobileImage": "/images/banners/hero-new-arrivals.webp",
       "secondaryCta": {
         "label": "Trending Now",
         "href": "/collections/trending"
@@ -72,7 +72,7 @@
         "href": "/collections/affordable"
       },
       "image": "/images/banners/hero-wholesale.webp",
-      "mobileImage": "/images/banners/hero-wholesale-mobile.webp",
+      "mobileImage": "/images/banners/hero-wholesale.webp",
       "secondaryCta": {
         "label": "Enquire on WhatsApp",
         "href": "/contact"
