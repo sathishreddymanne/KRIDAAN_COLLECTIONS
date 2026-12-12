@@ -91,6 +91,16 @@
       "image": null,
       "parent": null,
       "enabled": true
+    },
+    {
+      "slug": "dresses",
+      "name": "Dresses",
+      "parent": null,
+      "order": 5,
+      "enabled": true,
+      "tagline": "",
+      "description": "",
+      "image": null
     }
   ]
 }
