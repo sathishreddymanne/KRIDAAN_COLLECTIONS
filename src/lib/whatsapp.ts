@@ -15,6 +15,18 @@ export interface EnquiryItem {
   price: number;
   url: string;
   id?: string;
+  /** links to the product photos (JPG copies WhatsApp can show) */
+  photos?: string[];
+}
+
+/**
+ * Links to a product's photos: JPG copies made at build time (scripts/make-share-images.mjs).
+ * WhatsApp cannot attach pictures to a pre-filled message, so the photos go in as links –
+ * the shop taps one to see it, and the product link above them shows the main photo as a preview.
+ */
+export function photoLinks(slug: string, count: number, origin: string): string[] {
+  const base = origin.replace(/\/$/, "");
+  return Array.from({ length: Math.max(1, Math.min(count, 12)) }, (_, i) => `${base}/share/${slug}-${i + 1}.jpg`);
 }
 
 export function productEnquiryMessage(item: EnquiryItem): string {
@@ -22,9 +34,12 @@ export function productEnquiryMessage(item: EnquiryItem): string {
     "Hello KRIDAAN Collections!",
     "I'm interested in this product:",
     "",
-    `${item.name} – ${formatPrice(item.price)}`,
+    `*${item.name}* – ${formatPrice(item.price)}`,
     item.id ? `Product ID: ${item.id}` : null,
     item.url,
+    ...(item.photos?.length
+      ? ["", item.photos.length > 1 ? `Photos (${item.photos.length}):` : "Photo:", ...item.photos.map((u, i) => (item.photos!.length > 1 ? `${i + 1}) ${u}` : u))]
+      : []),
     "",
     "Please share availability and purchasing details.",
     "Thank you!",
@@ -34,14 +49,18 @@ export function productEnquiryMessage(item: EnquiryItem): string {
 }
 
 export function wishlistEnquiryMessage(items: EnquiryItem[]): string {
-  const lines = items.flatMap((item, i) => [`${i + 1}. ${item.name} – ${formatPrice(item.price)}`, item.url]);
+  const lines = items.flatMap((item, i) => [
+    `${i + 1}. *${item.name}* – ${formatPrice(item.price)}`,
+    item.url,
+    ...(item.photos?.length ? [`Photo: ${item.photos[0]}`] : []),
+    "",
+  ]);
   const total = items.reduce((sum, i) => sum + i.price, 0);
   return [
     "Hello KRIDAAN Collections!",
     "I'm interested in these products:",
     "",
     ...lines,
-    "",
     `Total displayed price: ${formatPrice(total)}`,
     "",
     "Please share availability and purchasing details.",

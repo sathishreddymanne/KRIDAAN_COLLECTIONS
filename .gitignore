@@ -44,3 +44,6 @@ next-env.d.ts
 # local only
 .claude/
 *.log
+
+# made at build time from product photos (scripts/make-share-images.mjs)
+public/share/

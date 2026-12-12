@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { Share2 } from "lucide-react";
 import { SITE_URL } from "@/config/site";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
-import { productEnquiryMessage, productUrl, whatsappUrl } from "@/lib/whatsapp";
+import { photoLinks, productEnquiryMessage, productUrl, whatsappUrl } from "@/lib/whatsapp";
 import { useIsClient } from "@/lib/wishlist";
 import { toast } from "@/lib/toast";
 import { cn } from "@/lib/format";
@@ -16,11 +16,17 @@ interface ProductRef {
   name: string;
   price: number;
   availability: string;
+  /** how many photos the product has (all are linked in the WhatsApp message) */
+  imageCount?: number;
+}
+
+function useOrigin() {
+  const isClient = useIsClient();
+  return isClient ? window.location.origin : SITE_URL;
 }
 
 function useProductLink(slug: string) {
-  const isClient = useIsClient();
-  return productUrl(slug, isClient ? window.location.origin : SITE_URL);
+  return productUrl(slug, useOrigin());
 }
 
 export function WhatsAppEnquiryButton({
@@ -35,8 +41,10 @@ export function WhatsAppEnquiryButton({
   /** "card" = small button under a product card; "sm" = beside the stock label on the product page */
   size?: "md" | "sm" | "card";
 }) {
-  const url = useProductLink(product.slug);
-  const href = whatsappUrl(productEnquiryMessage({ name: product.name, price: product.price, url, id: product.id }));
+  const origin = useOrigin();
+  const url = productUrl(product.slug, origin);
+  const photos = photoLinks(product.slug, product.imageCount ?? 1, origin);
+  const href = whatsappUrl(productEnquiryMessage({ name: product.name, price: product.price, url, id: product.id, photos }));
   return (
     <a
       href={href}

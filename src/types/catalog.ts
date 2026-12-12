@@ -51,6 +51,8 @@ export interface ProductSummary {
   price: number;
   originalPrice: number | null;
   image: string;
+  /** number of photos (for the WhatsApp enquiry links) */
+  imageCount: number;
   availability: Availability;
   isNewArrival: boolean;
   isTrending: boolean;

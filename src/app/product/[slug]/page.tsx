@@ -29,7 +29,8 @@ export async function generateMetadata({ params }: PageProps<"/product/[slug]">)
       type: "website",
       title: `${product.name} – ${formatPrice(product.price)}`,
       description,
-      images: product.images.slice(0, 1).map((url) => ({ url, width: 1000, height: 1250, alt: product.name })),
+      // JPG copy of the main photo (made at build time) – WhatsApp shows it in the chat when the link is sent
+      images: [{ url: `/share/${product.slug}-1.jpg`, alt: product.name }],
     },
   };
 }
@@ -50,7 +51,7 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
   const related = summaries(getRelatedProducts(product));
   const off = discountPercent(product.price, product.originalPrice);
   const soldOut = product.availability === "out_of_stock";
-  const ref = { id: product.id, slug: product.slug, name: product.name, price: product.price, availability: product.availability };
+  const ref = { id: product.id, slug: product.slug, name: product.name, price: product.price, availability: product.availability, imageCount: product.images.length };
   const details = Object.entries(product.details).filter(([, v]) => v);
 
   const jsonLd = {

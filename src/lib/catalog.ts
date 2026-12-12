@@ -238,6 +238,7 @@ export function toSummary(p: Product): ProductSummary {
     price: p.price,
     originalPrice: p.originalPrice,
     image: p.images[0],
+    imageCount: p.images.length,
     availability: p.availability,
     isNewArrival: p.isNewArrival,
     isTrending: p.isTrending,
