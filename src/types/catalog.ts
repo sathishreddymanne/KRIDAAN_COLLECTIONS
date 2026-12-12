@@ -159,7 +159,7 @@ export type HomeSection =
   | (SectionBase & { type: "featured"; cards: FeaturedCollection[] })
   | (SectionBase & { type: "products"; source: ProductSource; limit: number; link: string })
   | (SectionBase & { type: "promotions" })
-  | (SectionBase & { type: "affordable" })
+  | (SectionBase & { type: "affordable"; /** own photo (empty = the standard picture) */ image?: string })
   | (SectionBase & { type: "about" })
   | (SectionBase & { type: "testimonials"; items: Testimonial[] })
   | (SectionBase & { type: "contact" });

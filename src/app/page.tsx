@@ -94,7 +94,7 @@ function Section({ section: s }: { section: HomeSection }) {
       );
       return (
         <Wrap s={s} label="Affordable collections">
-          <AffordableBanner eyebrow={s.eyebrow} title={s.title} text={s.text} />
+          <AffordableBanner eyebrow={s.eyebrow} title={s.title} text={s.text} image={s.image} />
           {list.length > 0 && (
             <div className="mt-8 md:mt-12">
               <ProductRail products={list} label="Affordable picks" />
