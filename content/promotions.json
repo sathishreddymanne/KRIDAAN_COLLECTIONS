@@ -2,29 +2,6 @@
   "version": 1,
   "promotions": [
     {
-      "id": "offer-sarees",
-      "enabled": true,
-      "title": "Sarees",
-      "subtitle": "",
-      "discount": 50,
-      "image": "/images/promotions/offer-sarees-mxhfjff3.webp",
-      "target": {
-        "categories": [
-          "sarees"
-        ],
-        "productIds": [],
-        "minDiscount": 40,
-        "maxPrice": null
-      },
-      "placements": [
-        "tiles"
-      ],
-      "start": "2026-12-10",
-      "end": "2026-12-12",
-      "hideWhenExpired": true,
-      "createdAt": "2026-12-10"
-    },
-    {
       "id": "offer-1",
       "enabled": true,
       "title": "Sarees",
