@@ -6,7 +6,7 @@ import { AlertCircle, ShoppingCart, Trash2, X } from "lucide-react";
 import type { ProductSummary } from "@/types/catalog";
 import { useIsClient, useWishlist } from "@/lib/wishlist";
 import { formatPrice, cn } from "@/lib/format";
-import { photoLinks, productUrl, whatsappUrl, wishlistEnquiryMessage } from "@/lib/whatsapp";
+import { productUrl, whatsappUrl, wishlistEnquiryMessage } from "@/lib/whatsapp";
 import { ProductImage } from "@/components/product/ProductImage";
 import { PriceTag } from "@/components/product/PriceTag";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
@@ -59,7 +59,7 @@ export function WishlistView({ products }: { products: ProductSummary[] }) {
 
   const origin = window.location.origin;
   const enquiryHref = whatsappUrl(
-    wishlistEnquiryMessage(available.map((p) => ({ name: p.name, price: p.price, url: productUrl(p.slug, origin), id: p.id, photos: photoLinks(p.slug, 1, origin) }))),
+    wishlistEnquiryMessage(available.map((p) => ({ name: p.name, price: p.price, url: productUrl(p.slug, origin), id: p.id }))),
   );
 
   return (

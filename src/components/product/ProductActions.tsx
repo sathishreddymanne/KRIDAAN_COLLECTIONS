@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { Share2 } from "lucide-react";
 import { SITE_URL } from "@/config/site";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
-import { photoLinks, productEnquiryMessage, productUrl, whatsappUrl } from "@/lib/whatsapp";
+import { productEnquiryMessage, productUrl, whatsappUrl } from "@/lib/whatsapp";
 import { useIsClient } from "@/lib/wishlist";
 import { toast } from "@/lib/toast";
 import { cn } from "@/lib/format";
@@ -41,10 +41,9 @@ export function WhatsAppEnquiryButton({
   /** "card" = small button under a product card; "sm" = beside the stock label on the product page */
   size?: "md" | "sm" | "card";
 }) {
-  const origin = useOrigin();
-  const url = productUrl(product.slug, origin);
-  const photos = photoLinks(product.slug, product.imageCount ?? 1, origin);
-  const href = whatsappUrl(productEnquiryMessage({ name: product.name, price: product.price, url, id: product.id, photos }));
+  // the product link shows the product photo as a preview in WhatsApp (og:image)
+  const url = useProductLink(product.slug);
+  const href = whatsappUrl(productEnquiryMessage({ name: product.name, price: product.price, url, id: product.id }));
   return (
     <a
       href={href}
