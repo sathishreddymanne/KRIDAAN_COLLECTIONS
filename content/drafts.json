@@ -42,11 +42,47 @@
       "fabricType": "",
       "colors": null,
       "occasions": null,
-      "aiSuggested": false,
-      "morePhotos": [
-        "/images/products/new/dmxle4qo5b9et3-mxle4qo5.webp",
-        "/images/products/new/dmxle4qo5t8jc4-mxle4qo5.webp"
-      ]
+      "aiSuggested": false
+    },
+    {
+      "id": "dmxle8s6o6dqs0",
+      "createdAt": "2026-12-13",
+      "image": "/images/products/new/dmxle4qo5b9et3-mxle4qo5.webp",
+      "name": "",
+      "category": "",
+      "price": null,
+      "originalPrice": null,
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "tags": [],
+      "description": "",
+      "fabricType": "",
+      "colors": null,
+      "occasions": null,
+      "aiSuggested": false
+    },
+    {
+      "id": "dmxle8s6o4ilp1",
+      "createdAt": "2026-12-13",
+      "image": "/images/products/new/dmxle4qo5t8jc4-mxle4qo5.webp",
+      "name": "",
+      "category": "",
+      "price": null,
+      "originalPrice": null,
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "tags": [],
+      "description": "",
+      "fabricType": "",
+      "colors": null,
+      "occasions": null,
+      "aiSuggested": false
     },
     {
       "id": "dmxle3tm0hwdv0",
