@@ -42,27 +42,10 @@
       "fabricType": "",
       "colors": null,
       "occasions": null,
-      "aiSuggested": false
-    },
-    {
-      "id": "dmxle4qo5b9et3",
-      "createdAt": "2026-12-13",
-      "image": "/images/products/new/dmxle4qo5b9et3-mxle4qo5.webp",
-      "name": "",
-      "category": "",
-      "price": null,
-      "originalPrice": null,
-      "availability": "in_stock",
-      "isNewArrival": true,
-      "isTrending": false,
-      "isBestSeller": false,
-      "isFeatured": false,
-      "tags": [],
-      "description": "",
-      "fabricType": "",
-      "colors": null,
-      "occasions": null,
-      "aiSuggested": false
+      "aiSuggested": false,
+      "morePhotos": [
+        "/images/products/new/dmxle4qo5b9et3-mxle4qo5.webp"
+      ]
     },
     {
       "id": "dmxle4qo5t8jc4",
