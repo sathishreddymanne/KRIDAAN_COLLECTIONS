@@ -101,6 +101,16 @@
       "tagline": "",
       "description": "",
       "image": null
+    },
+    {
+      "slug": "men-s-outfit",
+      "name": "Men's Outfit",
+      "parent": null,
+      "order": 6,
+      "enabled": true,
+      "tagline": "",
+      "description": "",
+      "image": null
     }
   ]
 }
