@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "drafts": [
+    {
+      "id": "dmxldoda2ecp40",
+      "createdAt": "2026-12-13",
+      "image": "/images/products/new/dmxldoda2ecp40-mxldodas.webp",
+      "name": "",
+      "category": "",
+      "price": null,
+      "originalPrice": null,
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "tags": [],
+      "description": "",
+      "fabricType": "",
+      "colors": null,
+      "occasions": null,
+      "aiSuggested": false
+    }
+  ]
+}
