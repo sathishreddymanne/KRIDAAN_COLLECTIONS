@@ -1,4 +1,25 @@
 {
   "version": 1,
-  "drafts": []
+  "drafts": [
+    {
+      "id": "dmxle3tm0hwdv0",
+      "createdAt": "2026-12-13",
+      "image": "/images/products/new/dmxle3tm0hwdv0-mxle3tmt.webp",
+      "name": "",
+      "category": "",
+      "price": null,
+      "originalPrice": null,
+      "availability": "in_stock",
+      "isNewArrival": true,
+      "isTrending": false,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "tags": [],
+      "description": "",
+      "fabricType": "",
+      "colors": null,
+      "occasions": null,
+      "aiSuggested": false
+    }
+  ]
 }
