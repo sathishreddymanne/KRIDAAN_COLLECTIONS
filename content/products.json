@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-14T11:29:21.558Z",
+  "updatedAt": "2026-12-14T11:32:57.355Z",
   "products": [
     {
       "id": "KC-MEN-002",
@@ -49,8 +49,8 @@
       "slug": "jagadeesh-outfit",
       "name": "jagadeesh Outfit",
       "category": "men-s-outfit",
-      "price": 10000,
-      "originalPrice": 14000,
+      "price": 999,
+      "originalPrice": 1499,
       "description": "",
       "images": [
         "/images/products/new/dmxlecfojvgrv0-mxlecfp3.webp",
@@ -66,7 +66,7 @@
       "tags": [],
       "isDemo": false,
       "createdAt": "2026-12-13",
-      "updatedAt": "2026-12-13"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "KC-SAR-002",
