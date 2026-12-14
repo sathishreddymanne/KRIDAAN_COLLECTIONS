@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-13T05:31:33.749Z",
+  "updatedAt": "2026-12-14T11:26:40.393Z",
   "products": [
     {
       "id": "KC-MEN-001",
@@ -20,75 +20,6 @@
       "isNewArrival": true,
       "isTrending": false,
       "isBestSeller": false,
-      "isFeatured": false,
-      "details": {},
-      "tags": [],
-      "isDemo": false,
-      "createdAt": "2026-12-13",
-      "updatedAt": "2026-12-13"
-    },
-    {
-      "id": "KC-KID-008",
-      "slug": "kids-dress",
-      "name": "kids dress",
-      "category": "kids-fashion",
-      "price": 699,
-      "originalPrice": 999,
-      "description": "",
-      "images": [
-        "/images/products/new/dmxle4qndskn40-mxle4qo4.webp",
-        "/images/products/new/dmxle4qo4gdqq1-mxle4qo5.webp"
-      ],
-      "availability": "in_stock",
-      "isNewArrival": true,
-      "isTrending": false,
-      "isBestSeller": false,
-      "isFeatured": false,
-      "details": {},
-      "tags": [],
-      "isDemo": false,
-      "createdAt": "2026-12-13",
-      "updatedAt": "2026-12-13"
-    },
-    {
-      "id": "KC-SLK-009",
-      "slug": "half-saree",
-      "name": "half saree",
-      "category": "silk-sarees",
-      "price": 799,
-      "originalPrice": 1299,
-      "description": "",
-      "images": [
-        "/images/products/new/dmxle4qo5outi2-mxle4qo5.webp",
-        "/images/products/new/dmxle4qo5b9et3-mxle4qo5.webp",
-        "/images/products/new/dmxle4qo5t8jc4-mxle4qo5.webp"
-      ],
-      "availability": "limited",
-      "isNewArrival": true,
-      "isTrending": false,
-      "isBestSeller": true,
-      "isFeatured": false,
-      "details": {},
-      "tags": [],
-      "isDemo": false,
-      "createdAt": "2026-12-13",
-      "updatedAt": "2026-12-13"
-    },
-    {
-      "id": "KC-KID-009",
-      "slug": "kids-gown",
-      "name": "kids gown",
-      "category": "kids-fashion",
-      "price": 499,
-      "originalPrice": 899,
-      "description": "",
-      "images": [
-        "/images/products/new/dmxle3tm0hwdv0-mxle3tmt.webp"
-      ],
-      "availability": "limited",
-      "isNewArrival": true,
-      "isTrending": false,
-      "isBestSeller": true,
       "isFeatured": false,
       "details": {},
       "tags": [],
