@@ -1,8 +1,49 @@
 {
   "$schema": "./schema/products.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-14T11:26:40.393Z",
+  "updatedAt": "2026-12-14T11:29:21.558Z",
   "products": [
+    {
+      "id": "KC-MEN-002",
+      "slug": "arey-entra-idhi",
+      "name": "arey entra idhi !",
+      "category": "men-s-outfit",
+      "price": 1599,
+      "originalPrice": 2399,
+      "description": "arey entra idhi , evvara meru antha !",
+      "images": [
+        "/images/products/kc-men-002/mxn6ww45-1.webp",
+        "/images/products/kc-men-002/mxn6ww45-2.webp",
+        "/images/products/kc-men-002/mxn6ww45-3.webp"
+      ],
+      "availability": "limited",
+      "isNewArrival": true,
+      "isTrending": true,
+      "isBestSeller": false,
+      "isFeatured": false,
+      "details": {
+        "fabric": "cotton",
+        "length": "5",
+        "occasion": "anytime",
+        "care": "ne istam inka"
+      },
+      "tags": [],
+      "isDemo": false,
+      "createdAt": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "colors": [
+        "orange",
+        "maroon",
+        "white"
+      ],
+      "occasions": [
+        "wedding",
+        "festive",
+        "party",
+        "office",
+        "daily"
+      ]
+    },
     {
       "id": "KC-MEN-001",
       "slug": "jagadeesh-outfit",
