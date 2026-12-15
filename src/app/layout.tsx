@@ -1,6 +1,5 @@
 import { appearance } from "@/lib/content";
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Great_Vibes, Jost } from "next/font/google";
 import "./globals.css";
 import "./glass.css";
 import { SITE_URL, UI_STYLE, siteConfig } from "@/config/site";
@@ -11,28 +10,6 @@ import { BottomNav } from "@/components/layout/BottomNav";
 import { ScrollDirection } from "@/components/layout/ScrollDirection";
 import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
 import { Toaster } from "@/components/ui/Toaster";
-
-const cormorant = Cormorant_Garamond({
-  variable: "--font-cormorant",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  style: ["normal", "italic"],
-  display: "swap",
-});
-
-const greatVibes = Great_Vibes({
-  variable: "--font-great-vibes",
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
-const jost = Jost({
-  variable: "--font-jost",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -77,7 +54,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     // suppressHydrationWarning: browser extensions (dark mode, translate, Grammarly…) often add
     // attributes to <html>/<body> before React loads; this only silences that attribute mismatch.
-    <html lang="en-IN" data-ui={UI_STYLE} data-theme={appearance.theme} className={`${cormorant.variable} ${greatVibes.variable} ${jost.variable}`} suppressHydrationWarning>
+    <html lang="en-IN" data-ui={UI_STYLE} data-theme={appearance.theme} suppressHydrationWarning>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body className="flex min-h-dvh flex-col" suppressHydrationWarning>
         <a
           href="#main"
