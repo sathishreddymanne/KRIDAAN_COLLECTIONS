@@ -3,7 +3,7 @@
 A premium, mobile-first catalogue website for **KRIDAAN Collections** – sarees, handlooms, dress materials, women's and kids fashion.
 Customers browse, save favourites to a wishlist and enquire on **WhatsApp**. There are no online payments, no customer accounts and no database.
 
-> The private admin website lives in the sibling project `../kridaan-admin` (Phase 2) – it edits `content/*.json` and `public/images/…` here, locally or through GitHub commits. Phase 3 (integration) is not started.
+> The admin website edits this storefront's `content/*.json` and `public/images/…` files. In live mode, each save commits to GitHub and Vercel rebuilds the storefront. Product drafts are intentionally excluded from the customer website until you publish them from **Bulk upload**. Check **Preview & publish** in the admin for deployment status if a save does not appear.
 
 ---
 

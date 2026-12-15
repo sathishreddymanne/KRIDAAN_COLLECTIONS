@@ -13,7 +13,8 @@ import { availabilityLabel, cn, discountPercent, formatPrice } from "@/lib/forma
 import { SITE_URL } from "@/config/site";
 
 export function generateStaticParams() {
-  return getAllProducts().map((p) => ({ slug: p.slug }));
+  const products = getAllProducts();
+  return products.length ? products.map((p) => ({ slug: p.slug })) : [{ slug: "__empty_catalog__" }];
 }
 
 export async function generateMetadata({ params }: PageProps<"/product/[slug]">): Promise<Metadata> {
